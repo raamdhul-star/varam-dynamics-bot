@@ -90,8 +90,8 @@
     "open_time": "2026-11-15T15:56:37.862150+00:00",
     "status": "open",
     "peak_pnl_pct": 0.097111755715667,
-    "current_price": 59639.0,
-    "current_pnl_pct": 6.991
+    "current_price": 59308.0,
+    "current_pnl_pct": 7.508
   },
   {
     "id": "ETH_4h_fixed_pct_2026-11-15",
@@ -110,8 +110,8 @@
     "open_time": "2026-11-15T15:56:37.862948+00:00",
     "status": "open",
     "peak_pnl_pct": 0.09575791855203618,
-    "current_price": 1664.6,
-    "current_pnl_pct": 5.848
+    "current_price": 1660.6,
+    "current_pnl_pct": 6.075
   },
   {
     "id": "PENGU_1d_cpr_target_2026-11-16",
@@ -150,8 +150,8 @@
     "open_time": "2026-11-20T04:37:36.309246+00:00",
     "status": "open",
     "peak_pnl_pct": 0.08573024294889695,
-    "current_price": 0.003448,
-    "current_pnl_pct": 3.714
+    "current_price": 0.003391,
+    "current_pnl_pct": 5.306
   },
   {
     "id": "kPEPE_4h_cpr_target_2026-11-20",
@@ -170,8 +170,8 @@
     "open_time": "2026-11-20T04:37:36.309246+00:00",
     "status": "open",
     "peak_pnl_pct": 0.08573024294889695,
-    "current_price": 0.003448,
-    "current_pnl_pct": 3.714
+    "current_price": 0.003391,
+    "current_pnl_pct": 5.306
   },
   {
     "id": "BNB_4h_fixed_pct_2026-11-20",
@@ -210,8 +210,8 @@
     "open_time": "2026-11-20T13:41:30.893265+00:00",
     "status": "open",
     "peak_pnl_pct": 0.08730676171020411,
-    "current_price": 6.4596,
-    "current_pnl_pct": 6.411
+    "current_price": 6.4461,
+    "current_pnl_pct": 6.607
   },
   {
     "id": "ENA_4h_fixed_pct_2026-11-26",
@@ -230,8 +230,8 @@
     "open_time": "2026-11-26T00:45:02.070600+00:00",
     "status": "open",
     "peak_pnl_pct": 0.09881701485023917,
-    "current_price": 0.10486,
-    "current_pnl_pct": 5.573
+    "current_price": 0.1056,
+    "current_pnl_pct": 6.318
   },
   {
     "id": "ENA_4h_cpr_target_2026-11-26",
@@ -250,8 +250,8 @@
     "open_time": "2026-11-26T00:45:02.070600+00:00",
     "status": "open",
     "peak_pnl_pct": 0.09881701485023917,
-    "current_price": 0.10486,
-    "current_pnl_pct": 5.573
+    "current_price": 0.1056,
+    "current_pnl_pct": 6.318
   },
   {
     "id": "LIT_1h_fixed_pct_2026-11-29",
@@ -270,68 +270,8 @@
     "open_time": "2026-11-29T16:46:25.490416+00:00",
     "status": "open",
     "peak_pnl_pct": 0.07646972152644771,
-    "current_price": 2.8433,
-    "current_pnl_pct": 4.733
-  },
-  {
-    "id": "ZEC_4h_fixed_pct_2026-12-01",
-    "symbol": "ZEC",
-    "interval": "4h",
-    "direction": "long",
-    "exit_style": "fixed_pct",
-    "entry_price": 845.14,
-    "sl_price": 796.90642856,
-    "tp_price": 941.60714288,
-    "current_sl": 796.90642856,
-    "score": 7.87,
-    "risk_label": "Low-Medium Risk",
-    "cpr_width": 0.9969,
-    "cpr_type": "Ascending",
-    "open_time": "2026-12-01T05:16:01.863411+00:00",
-    "status": "open",
-    "peak_pnl_pct": 0.0,
-    "current_price": 800.83,
-    "current_pnl_pct": -5.243
-  },
-  {
-    "id": "ZEC_4h_cpr_target_2026-12-01",
-    "symbol": "ZEC",
-    "interval": "4h",
-    "direction": "long",
-    "exit_style": "cpr_target",
-    "entry_price": 845.14,
-    "sl_price": 796.90642856,
-    "tp_price": 941.60714288,
-    "current_sl": 796.90642856,
-    "score": 7.87,
-    "risk_label": "Low-Medium Risk",
-    "cpr_width": 0.9969,
-    "cpr_type": "Ascending",
-    "open_time": "2026-12-01T05:16:01.863411+00:00",
-    "status": "open",
-    "peak_pnl_pct": 0.0,
-    "current_price": 800.83,
-    "current_pnl_pct": -5.243
-  },
-  {
-    "id": "ZEC_4h_trailing_2026-12-01",
-    "symbol": "ZEC",
-    "interval": "4h",
-    "direction": "long",
-    "exit_style": "trailing",
-    "entry_price": 845.14,
-    "sl_price": 796.90642856,
-    "tp_price": 941.60714288,
-    "current_sl": 796.90642856,
-    "score": 7.87,
-    "risk_label": "Low-Medium Risk",
-    "cpr_width": 0.9969,
-    "cpr_type": "Ascending",
-    "open_time": "2026-12-01T05:16:01.863411+00:00",
-    "status": "open",
-    "peak_pnl_pct": 0.0,
-    "current_price": 800.83,
-    "current_pnl_pct": -5.243
+    "current_price": 2.7731,
+    "current_pnl_pct": 2.147
   },
   {
     "id": "AAVE_1h_fixed_pct_2026-12-01",
@@ -350,8 +290,8 @@
     "open_time": "2026-12-01T05:16:01.864180+00:00",
     "status": "open",
     "peak_pnl_pct": 0.011037390711229592,
-    "current_price": 96.379,
-    "current_pnl_pct": -0.396
+    "current_price": 95.715,
+    "current_pnl_pct": -1.082
   },
   {
     "id": "AAVE_1h_cpr_target_2026-12-01",
@@ -370,8 +310,8 @@
     "open_time": "2026-12-01T05:16:01.864180+00:00",
     "status": "open",
     "peak_pnl_pct": 0.011037390711229592,
-    "current_price": 96.379,
-    "current_pnl_pct": -0.396
+    "current_price": 95.715,
+    "current_pnl_pct": -1.082
   },
   {
     "id": "AAVE_1h_trailing_2026-12-01",
@@ -390,8 +330,8 @@
     "open_time": "2026-12-01T05:16:01.864180+00:00",
     "status": "open",
     "peak_pnl_pct": 0.011037390711229592,
-    "current_price": 96.379,
-    "current_pnl_pct": -0.396
+    "current_price": 95.715,
+    "current_pnl_pct": -1.082
   },
   {
     "id": "ARB_1h_fixed_pct_2026-12-01",
@@ -410,8 +350,8 @@
     "open_time": "2026-12-01T05:16:01.864814+00:00",
     "status": "open",
     "peak_pnl_pct": 0.00565455791638103,
-    "current_price": 0.11641,
-    "current_pnl_pct": -0.266
+    "current_price": 0.1172,
+    "current_pnl_pct": 0.411
   },
   {
     "id": "ARB_1h_cpr_target_2026-12-01",
@@ -430,8 +370,8 @@
     "open_time": "2026-12-01T05:16:01.864814+00:00",
     "status": "open",
     "peak_pnl_pct": 0.00565455791638103,
-    "current_price": 0.11641,
-    "current_pnl_pct": -0.266
+    "current_price": 0.1172,
+    "current_pnl_pct": 0.411
   },
   {
     "id": "ARB_1h_trailing_2026-12-01",
@@ -450,7 +390,7 @@
     "open_time": "2026-12-01T05:16:01.864814+00:00",
     "status": "open",
     "peak_pnl_pct": 0.00565455791638103,
-    "current_price": 0.11641,
-    "current_pnl_pct": -0.266
+    "current_price": 0.1172,
+    "current_pnl_pct": 0.411
   }
 ]
