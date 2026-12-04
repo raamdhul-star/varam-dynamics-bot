@@ -2,55 +2,29 @@
   "offset": 262981543,
   "sigs": [
     {
-      "symbol": "AVAX",
-      "direction": "short",
-      "interval": "4h",
-      "score": 7.92,
-      "entry": 6.1296,
-      "sl": 6.33015,
-      "tp": 5.7285,
-      "sl_pct": 3.272,
-      "rr": 2.0,
-      "bar_time": "2026-12-03 04:00:00+00:00",
-      "source": "hyperliquid"
-    },
-    {
-      "symbol": "ZEC",
+      "symbol": "ARB",
       "direction": "long",
       "interval": "1h",
-      "score": 7.77,
-      "entry": 922.48,
-      "sl": 858.95821429,
-      "tp": 1049.52357142,
-      "sl_pct": 6.886,
+      "score": 7.88,
+      "entry": 0.12236,
+      "sl": 0.117905,
+      "tp": 0.13127,
+      "sl_pct": 3.641,
       "rr": 2.0,
-      "bar_time": "2026-12-03 18:00:00+00:00",
+      "bar_time": "2026-12-04 16:00:00+00:00",
       "source": "hyperliquid"
     },
     {
-      "symbol": "TRUMP",
+      "symbol": "LIT",
       "direction": "short",
-      "interval": "1w",
-      "score": 7.52,
-      "entry": 0.77489,
-      "sl": 1.33909464,
-      "tp": -0.35351928,
-      "sl_pct": 72.811,
+      "interval": "1h",
+      "score": 7.68,
+      "entry": 2.2535,
+      "sl": 2.3528,
+      "tp": 2.0549,
+      "sl_pct": 4.406,
       "rr": 2.0,
-      "bar_time": "2026-11-26 00:00:00+00:00",
-      "source": "hyperliquid"
-    },
-    {
-      "symbol": "LDO",
-      "direction": "short",
-      "interval": "4h",
-      "score": 7.5,
-      "entry": 0.22554,
-      "sl": 0.2335875,
-      "tp": 0.209445,
-      "sl_pct": 3.568,
-      "rr": 2.0,
-      "bar_time": "2026-12-03 04:00:00+00:00",
+      "bar_time": "2026-12-04 18:00:00+00:00",
       "source": "hyperliquid"
     }
   ],
@@ -230,9 +204,42 @@
     "AVAX_short_4h_2026-12-03 04:00:00+00:00": "2026-12-03T21:54:41.243809+00:00",
     "ZEC_long_1h_2026-12-03 18:00:00+00:00": "2026-12-03T21:54:41.243809+00:00",
     "TRUMP_short_1w_2026-11-26 00:00:00+00:00": "2026-12-03T21:54:41.243809+00:00",
-    "LDO_short_4h_2026-12-03 04:00:00+00:00": "2026-12-03T21:54:41.243809+00:00"
+    "LDO_short_4h_2026-12-03 04:00:00+00:00": "2026-12-03T21:54:41.243809+00:00",
+    "ARB_long_1h_2026-12-04 16:00:00+00:00": "2026-12-04T19:31:07.004586+00:00",
+    "LIT_short_1h_2026-12-04 18:00:00+00:00": "2026-12-04T19:31:07.004586+00:00"
   },
   "batches": {
+    "4116": {
+      "time": "2026-12-04T19:31:07.004586+00:00",
+      "sigs": [
+        {
+          "symbol": "ARB",
+          "direction": "long",
+          "interval": "1h",
+          "score": 7.88,
+          "entry": 0.12236,
+          "sl": 0.117905,
+          "tp": 0.13127,
+          "sl_pct": 3.641,
+          "rr": 2.0,
+          "bar_time": "2026-12-04 16:00:00+00:00",
+          "source": "hyperliquid"
+        },
+        {
+          "symbol": "LIT",
+          "direction": "short",
+          "interval": "1h",
+          "score": 7.68,
+          "entry": 2.2535,
+          "sl": 2.3528,
+          "tp": 2.0549,
+          "sl_pct": 4.406,
+          "rr": 2.0,
+          "bar_time": "2026-12-04 18:00:00+00:00",
+          "source": "hyperliquid"
+        }
+      ]
+    },
     "4104": {
       "time": "2026-12-03T21:54:41.243809+00:00",
       "sigs": [
@@ -687,24 +694,6 @@
           "sl_pct": 2.017,
           "rr": 2.0,
           "bar_time": "2026-11-23 13:00:00+00:00",
-          "source": "hyperliquid"
-        }
-      ]
-    },
-    "3937": {
-      "time": "2026-11-23T04:10:10.681776+00:00",
-      "sigs": [
-        {
-          "symbol": "XRP",
-          "direction": "long",
-          "interval": "1h",
-          "score": 7.68,
-          "entry": 0.93208,
-          "sl": 0.9215875,
-          "tp": 0.953065,
-          "sl_pct": 1.126,
-          "rr": 2.0,
-          "bar_time": "2026-11-23 03:00:00+00:00",
           "source": "hyperliquid"
         }
       ]
@@ -2461,19 +2450,19 @@
       "symbol": "LIT",
       "direction": "short",
       "interval": "1h",
-      "first_seen": "2026-12-02T00:31:48.019958+00:00",
-      "last_seen": "2026-12-02T00:31:48.019958+00:00",
-      "last_bar_time": "2026-12-01 22:00:00+00:00",
-      "entry": 2.8479,
-      "target": 2.68137858,
-      "stop": 2.93116071,
+      "first_seen": "2026-12-04T19:31:07.004586+00:00",
+      "last_seen": "2026-12-04T19:31:07.004586+00:00",
+      "last_bar_time": "2026-12-04 18:00:00+00:00",
+      "entry": 2.2535,
+      "target": 2.0549,
+      "stop": 2.3528,
       "score": 7.68,
       "rr": 2.0,
       "risk_emoji": "\ud83d\udfe1",
       "status": "active",
       "lifecycle_label": "new",
-      "last_alerted_at": "2026-12-02T00:31:48.019958+00:00",
-      "alert_count": 22
+      "last_alerted_at": "2026-12-04T19:31:07.004586+00:00",
+      "alert_count": 23
     },
     "ETHFI|long|1d": {
       "symbol": "ETHFI",
@@ -4657,19 +4646,19 @@
       "symbol": "ARB",
       "direction": "long",
       "interval": "1h",
-      "first_seen": "2026-12-01T05:16:01.142814+00:00",
-      "last_seen": "2026-12-01T05:16:01.142814+00:00",
-      "last_bar_time": "2026-12-01 02:00:00+00:00",
-      "entry": 0.11672,
-      "target": 0.12230858,
-      "stop": 0.11392571,
-      "score": 7.77,
+      "first_seen": "2026-12-04T19:31:07.004586+00:00",
+      "last_seen": "2026-12-04T19:31:07.004586+00:00",
+      "last_bar_time": "2026-12-04 16:00:00+00:00",
+      "entry": 0.12236,
+      "target": 0.13127,
+      "stop": 0.117905,
+      "score": 7.88,
       "rr": 2.0,
       "risk_emoji": "\ud83d\udfe1",
       "status": "active",
       "lifecycle_label": "new",
-      "last_alerted_at": "2026-12-01T05:16:01.142814+00:00",
-      "alert_count": 24
+      "last_alerted_at": "2026-12-04T19:31:07.004586+00:00",
+      "alert_count": 25
     },
     "XMR|long|4h": {
       "symbol": "XMR",
