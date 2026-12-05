@@ -2,94 +2,29 @@
   "offset": 262981543,
   "sigs": [
     {
-      "symbol": "AVAX",
-      "direction": "short",
-      "interval": "4h",
-      "score": 9.52,
-      "entry": 5.4368,
-      "sl": 5.880125,
-      "tp": 4.55015,
-      "sl_pct": 8.154,
-      "rr": 2.0,
-      "bar_time": "2026-12-04 20:00:00+00:00",
-      "source": "hyperliquid"
-    },
-    {
-      "symbol": "ETH",
-      "direction": "short",
-      "interval": "4h",
-      "score": 8.8,
-      "entry": 1413.7,
-      "sl": 1524.175,
-      "tp": 1192.75,
-      "sl_pct": 7.815,
-      "rr": 2.0,
-      "bar_time": "2026-12-04 20:00:00+00:00",
-      "source": "hyperliquid"
-    },
-    {
-      "symbol": "ENA",
-      "direction": "short",
-      "interval": "4h",
-      "score": 8.3,
-      "entry": 0.085059,
-      "sl": 0.0953491,
-      "tp": 0.0644788,
-      "sl_pct": 12.098,
-      "rr": 2.0,
-      "bar_time": "2026-12-04 20:00:00+00:00",
-      "source": "hyperliquid"
-    },
-    {
-      "symbol": "NEAR",
-      "direction": "short",
-      "interval": "4h",
-      "score": 8.2,
-      "entry": 2.9487,
-      "sl": 3.31628571,
-      "tp": 2.21352858,
-      "sl_pct": 12.466,
-      "rr": 2.0,
-      "bar_time": "2026-12-04 20:00:00+00:00",
-      "source": "hyperliquid"
-    },
-    {
-      "symbol": "PENDLE",
-      "direction": "short",
-      "interval": "4h",
-      "score": 8.0,
-      "entry": 0.95285,
-      "sl": 1.04405,
-      "tp": 0.77045,
-      "sl_pct": 9.571,
-      "rr": 2.0,
-      "bar_time": "2026-12-04 20:00:00+00:00",
-      "source": "hyperliquid"
-    },
-    {
-      "symbol": "XPL",
-      "direction": "short",
-      "interval": "4h",
-      "score": 7.79,
-      "entry": 0.030026,
-      "sl": 0.03513006,
-      "tp": 0.01981788,
-      "sl_pct": 16.999,
-      "rr": 2.0,
-      "bar_time": "2026-12-04 20:00:00+00:00",
-      "source": "hyperliquid"
-    },
-    {
       "symbol": "LTC",
       "direction": "short",
-      "interval": "1h",
-      "score": 7.68,
-      "entry": 33.896,
-      "sl": 35.28896429,
-      "tp": 31.11007142,
-      "sl_pct": 4.11,
+      "interval": "1d",
+      "score": 7.91,
+      "entry": 33.583,
+      "sl": 37.906,
+      "tp": 24.937,
+      "sl_pct": 12.873,
       "rr": 2.0,
-      "bar_time": "2026-12-04 22:00:00+00:00",
+      "bar_time": "2026-12-04 00:00:00+00:00",
+      "source": "hyperliquid"
+    },
+    {
+      "symbol": "WIF",
+      "direction": "short",
+      "interval": "4h",
+      "score": 7.7,
+      "entry": 0.11518,
+      "sl": 0.12717464,
+      "tp": 0.09119072,
+      "sl_pct": 10.414,
+      "rr": 2.0,
+      "bar_time": "2026-12-04 20:00:00+00:00",
       "source": "hyperliquid"
     }
   ],
@@ -278,9 +213,42 @@
     "NEAR_short_4h_2026-12-04 20:00:00+00:00": "2026-12-05T02:09:21.606128+00:00",
     "PENDLE_short_4h_2026-12-04 20:00:00+00:00": "2026-12-05T02:09:21.606128+00:00",
     "XPL_short_4h_2026-12-04 20:00:00+00:00": "2026-12-05T02:09:21.606128+00:00",
-    "LTC_short_1h_2026-12-04 22:00:00+00:00": "2026-12-05T02:09:21.606128+00:00"
+    "LTC_short_1h_2026-12-04 22:00:00+00:00": "2026-12-05T02:09:21.606128+00:00",
+    "LTC_short_1d_2026-12-04 00:00:00+00:00": "2026-12-05T11:17:58.030944+00:00",
+    "WIF_short_4h_2026-12-04 20:00:00+00:00": "2026-12-05T11:17:58.030944+00:00"
   },
   "batches": {
+    "4135": {
+      "time": "2026-12-05T11:17:58.030944+00:00",
+      "sigs": [
+        {
+          "symbol": "LTC",
+          "direction": "short",
+          "interval": "1d",
+          "score": 7.91,
+          "entry": 33.583,
+          "sl": 37.906,
+          "tp": 24.937,
+          "sl_pct": 12.873,
+          "rr": 2.0,
+          "bar_time": "2026-12-04 00:00:00+00:00",
+          "source": "hyperliquid"
+        },
+        {
+          "symbol": "WIF",
+          "direction": "short",
+          "interval": "4h",
+          "score": 7.7,
+          "entry": 0.11518,
+          "sl": 0.12717464,
+          "tp": 0.09119072,
+          "sl_pct": 10.414,
+          "rr": 2.0,
+          "bar_time": "2026-12-04 20:00:00+00:00",
+          "source": "hyperliquid"
+        }
+      ]
+    },
     "4123": {
       "time": "2026-12-05T02:09:21.606128+00:00",
       "sigs": [
@@ -774,24 +742,6 @@
           "sl_pct": 4.044,
           "rr": 2.0,
           "bar_time": "2026-11-24 12:00:00+00:00",
-          "source": "hyperliquid"
-        }
-      ]
-    },
-    "3963": {
-      "time": "2026-11-24T13:00:23.399079+00:00",
-      "sigs": [
-        {
-          "symbol": "ZRO",
-          "direction": "short",
-          "interval": "1h",
-          "score": 7.77,
-          "entry": 1.0541,
-          "sl": 1.08885714,
-          "tp": 0.98458572,
-          "sl_pct": 3.297,
-          "rr": 2.0,
-          "bar_time": "2026-11-24 11:00:00+00:00",
           "source": "hyperliquid"
         }
       ]
@@ -6310,19 +6260,19 @@
       "symbol": "LTC",
       "direction": "short",
       "interval": "1d",
-      "first_seen": "2026-08-13T09:58:09.665733+00:00",
-      "last_seen": "2026-08-13T09:58:09.665733+00:00",
-      "last_bar_time": "2026-08-12 00:00:00+00:00",
-      "entry": 44.87,
-      "target": 41.92978572,
-      "stop": 46.34010714,
-      "score": 6.51,
+      "first_seen": "2026-12-05T11:17:58.030944+00:00",
+      "last_seen": "2026-12-05T11:17:58.030944+00:00",
+      "last_bar_time": "2026-12-04 00:00:00+00:00",
+      "entry": 33.583,
+      "target": 24.937,
+      "stop": 37.906,
+      "score": 7.91,
       "rr": 2.0,
       "risk_emoji": "\ud83d\udfe1",
       "status": "active",
       "lifecycle_label": "new",
-      "last_alerted_at": "2026-08-13T09:58:09.665733+00:00",
-      "alert_count": 1
+      "last_alerted_at": "2026-12-05T11:17:58.030944+00:00",
+      "alert_count": 2
     },
     "ARB|short|1d": {
       "symbol": "ARB",
@@ -6904,19 +6854,19 @@
       "symbol": "WIF",
       "direction": "short",
       "interval": "4h",
-      "first_seen": "2026-11-09T07:18:56.813669+00:00",
-      "last_seen": "2026-11-09T07:18:56.813669+00:00",
-      "last_bar_time": "2026-11-08 20:00:00+00:00",
-      "entry": 0.15503,
-      "target": 0.14647358,
-      "stop": 0.15930821,
-      "score": 8.0,
+      "first_seen": "2026-12-05T11:17:58.030944+00:00",
+      "last_seen": "2026-12-05T11:17:58.030944+00:00",
+      "last_bar_time": "2026-12-04 20:00:00+00:00",
+      "entry": 0.11518,
+      "target": 0.09119072,
+      "stop": 0.12717464,
+      "score": 7.7,
       "rr": 2.0,
-      "risk_emoji": "\ud83d\udfe2",
+      "risk_emoji": "\ud83d\udfe1",
       "status": "active",
       "lifecycle_label": "new",
-      "last_alerted_at": "2026-11-09T07:18:56.813669+00:00",
-      "alert_count": 2
+      "last_alerted_at": "2026-12-05T11:17:58.030944+00:00",
+      "alert_count": 3
     },
     "OP|long|4h": {
       "symbol": "OP",
