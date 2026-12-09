@@ -1944,7 +1944,9 @@
     "aster|HYPEUSDT|short|1h|2026-12-08 12:00:00+00:00": "2026-12-08T16:36:57.640916+00:00",
     "aster|TSLAUSDT|short|1h|2026-12-08 14:00:00+00:00": "2026-12-08T16:36:57.640916+00:00",
     "aster|SPCXUSDT|long|1h|2026-12-08 14:00:00+00:00": "2026-12-08T16:36:57.640916+00:00",
-    "aster|AAPLUSDT|long|4h|2026-12-08 12:00:00+00:00": "2026-12-08T16:36:57.640916+00:00"
+    "aster|AAPLUSDT|long|4h|2026-12-08 12:00:00+00:00": "2026-12-08T16:36:57.640916+00:00",
+    "aster|QQQUSDT|short|1h|2026-12-08 23:00:00+00:00": "2026-12-09T02:32:26.322052+00:00",
+    "aster|AAPLUSDT|long|4h|2026-12-08 20:00:00+00:00": "2026-12-09T02:32:26.322052+00:00"
   },
   "calls": {
     "aster|ETHUSDT|long|4h": {
@@ -2186,18 +2188,18 @@
       "direction": "long",
       "interval": "4h",
       "first_seen": "2026-12-08T16:36:57.640916+00:00",
-      "last_seen": "2026-12-08T16:36:57.640916+00:00",
-      "last_bar_time": "2026-12-08 12:00:00+00:00",
-      "entry": 351.2,
-      "target": 356.48428572,
-      "stop": 348.55785714,
+      "last_seen": "2026-12-09T02:32:26.322052+00:00",
+      "last_bar_time": "2026-12-08 20:00:00+00:00",
+      "entry": 353.1,
+      "target": 358.74214288,
+      "stop": 350.27892856,
       "score": 6.89,
       "rr": 2.0,
       "risk_emoji": "\ud83d\udfe1",
       "status": "active",
-      "lifecycle_label": "new",
-      "last_alerted_at": "2026-12-08T16:36:57.640916+00:00",
-      "alert_count": 24
+      "lifecycle_label": "continuing",
+      "last_alerted_at": "2026-12-09T02:32:26.322052+00:00",
+      "alert_count": 25
     },
     "aster|XAUUSDT|short|1h": {
       "symbol": "XAUUSDT",
@@ -3049,19 +3051,19 @@
       "symbol": "QQQUSDT",
       "direction": "short",
       "interval": "1h",
-      "first_seen": "2026-12-07T03:24:17.962348+00:00",
-      "last_seen": "2026-12-07T15:07:33.228267+00:00",
-      "last_bar_time": "2026-12-07 12:00:00+00:00",
-      "entry": 648.6,
-      "target": 639.26785712,
-      "stop": 653.26607144,
-      "score": 7.2,
+      "first_seen": "2026-12-09T02:32:26.322052+00:00",
+      "last_seen": "2026-12-09T02:32:26.322052+00:00",
+      "last_bar_time": "2026-12-08 23:00:00+00:00",
+      "entry": 646.88,
+      "target": 640.36142858,
+      "stop": 650.13928571,
+      "score": 7.1,
       "rr": 2.0,
       "risk_emoji": "\ud83d\udfe1",
       "status": "active",
-      "lifecycle_label": "continuing",
-      "last_alerted_at": "2026-12-07T15:07:33.228267+00:00",
-      "alert_count": 9
+      "lifecycle_label": "new",
+      "last_alerted_at": "2026-12-09T02:32:26.322052+00:00",
+      "alert_count": 10
     },
     "aster|AAPLUSDT|long|1h": {
       "symbol": "AAPLUSDT",
