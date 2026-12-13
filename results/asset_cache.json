@@ -1,12 +1,12 @@
 {
-  "timestamp": 1797069455.341779,
-  "fetched_at": "2026-12-12T09:57:35.341782+00:00",
+  "timestamp": 1797126130.367851,
+  "fetched_at": "2026-12-13T01:42:10.367852+00:00",
   "assets": [
     {
       "symbol": "BTC",
       "max_leverage": 40,
       "sz_decimals": 5,
-      "volume_usd": 2457091125.9509454,
+      "volume_usd": 1264769186.2835398,
       "tier": 1,
       "liquidity_score": 1.0
     },
@@ -14,7 +14,7 @@
       "symbol": "ETH",
       "max_leverage": 25,
       "sz_decimals": 4,
-      "volume_usd": 590170407.8322706,
+      "volume_usd": 269344732.62969023,
       "tier": 1,
       "liquidity_score": 1.0
     },
@@ -22,31 +22,23 @@
       "symbol": "HYPE",
       "max_leverage": 10,
       "sz_decimals": 2,
-      "volume_usd": 185870526.27843997,
-      "tier": 1,
-      "liquidity_score": 1.0
+      "volume_usd": 98559803.0642101,
+      "tier": 2,
+      "liquidity_score": 0.8
     },
     {
       "symbol": "ZEC",
       "max_leverage": 10,
       "sz_decimals": 2,
-      "volume_usd": 157779278.45809996,
-      "tier": 1,
-      "liquidity_score": 1.0
+      "volume_usd": 88083154.78410009,
+      "tier": 2,
+      "liquidity_score": 0.8
     },
     {
       "symbol": "SOL",
       "max_leverage": 20,
       "sz_decimals": 2,
-      "volume_usd": 131756944.07699007,
-      "tier": 1,
-      "liquidity_score": 1.0
-    },
-    {
-      "symbol": "XRP",
-      "max_leverage": 20,
-      "sz_decimals": 0,
-      "volume_usd": 28805586.841629997,
+      "volume_usd": 79986850.13114996,
       "tier": 2,
       "liquidity_score": 0.8
     },
@@ -54,15 +46,15 @@
       "symbol": "XMR",
       "max_leverage": 5,
       "sz_decimals": 3,
-      "volume_usd": 25251587.36295,
+      "volume_usd": 18166200.953019995,
       "tier": 2,
       "liquidity_score": 0.8
     },
     {
-      "symbol": "NEAR",
-      "max_leverage": 10,
-      "sz_decimals": 1,
-      "volume_usd": 25051140.58858999,
+      "symbol": "XRP",
+      "max_leverage": 20,
+      "sz_decimals": 0,
+      "volume_usd": 15126969.363969998,
       "tier": 2,
       "liquidity_score": 0.8
     },
@@ -70,7 +62,15 @@
       "symbol": "AAVE",
       "max_leverage": 10,
       "sz_decimals": 2,
-      "volume_usd": 18229487.171559997,
+      "volume_usd": 13545410.648499997,
+      "tier": 2,
+      "liquidity_score": 0.8
+    },
+    {
+      "symbol": "NEAR",
+      "max_leverage": 10,
+      "sz_decimals": 1,
+      "volume_usd": 12583572.375689996,
       "tier": 2,
       "liquidity_score": 0.8
     },
@@ -78,55 +78,15 @@
       "symbol": "ENA",
       "max_leverage": 10,
       "sz_decimals": 0,
-      "volume_usd": 11070573.470425,
+      "volume_usd": 10676751.054191006,
       "tier": 2,
       "liquidity_score": 0.8
     },
     {
-      "symbol": "LTC",
-      "max_leverage": 10,
-      "sz_decimals": 2,
-      "volume_usd": 10794270.40495,
-      "tier": 2,
-      "liquidity_score": 0.8
-    },
-    {
-      "symbol": "VVV",
-      "max_leverage": 3,
-      "sz_decimals": 2,
-      "volume_usd": 10392083.297940005,
-      "tier": 2,
-      "liquidity_score": 0.8
-    },
-    {
-      "symbol": "LIT",
+      "symbol": "MON",
       "max_leverage": 5,
       "sz_decimals": 0,
-      "volume_usd": 9979765.362199996,
-      "tier": 3,
-      "liquidity_score": 0.5
-    },
-    {
-      "symbol": "STRK",
-      "max_leverage": 5,
-      "sz_decimals": 1,
-      "volume_usd": 8772525.722342001,
-      "tier": 3,
-      "liquidity_score": 0.5
-    },
-    {
-      "symbol": "PUMP",
-      "max_leverage": 10,
-      "sz_decimals": 0,
-      "volume_usd": 8042305.014133005,
-      "tier": 3,
-      "liquidity_score": 0.5
-    },
-    {
-      "symbol": "kPEPE",
-      "max_leverage": 10,
-      "sz_decimals": 0,
-      "volume_usd": 7196235.581107998,
+      "volume_usd": 8244622.763237,
       "tier": 3,
       "liquidity_score": 0.5
     },
@@ -134,7 +94,31 @@
       "symbol": "PONS",
       "max_leverage": 3,
       "sz_decimals": 0,
-      "volume_usd": 5197628.125949999,
+      "volume_usd": 7540537.66393,
+      "tier": 3,
+      "liquidity_score": 0.5
+    },
+    {
+      "symbol": "PUMP",
+      "max_leverage": 10,
+      "sz_decimals": 0,
+      "volume_usd": 6958132.463870999,
+      "tier": 3,
+      "liquidity_score": 0.5
+    },
+    {
+      "symbol": "STRK",
+      "max_leverage": 5,
+      "sz_decimals": 1,
+      "volume_usd": 5663593.866675998,
+      "tier": 3,
+      "liquidity_score": 0.5
+    },
+    {
+      "symbol": "LIT",
+      "max_leverage": 5,
+      "sz_decimals": 0,
+      "volume_usd": 5380335.5042,
       "tier": 3,
       "liquidity_score": 0.5
     },
@@ -142,79 +126,23 @@
       "symbol": "TRUMP",
       "max_leverage": 10,
       "sz_decimals": 1,
-      "volume_usd": 5133038.1680350015,
+      "volume_usd": 5307538.092184003,
       "tier": 3,
       "liquidity_score": 0.5
-    },
-    {
-      "symbol": "ALGO",
-      "max_leverage": 5,
-      "sz_decimals": 0,
-      "volume_usd": 4618323.122256999,
-      "tier": 4,
-      "liquidity_score": 0.2
-    },
-    {
-      "symbol": "XPL",
-      "max_leverage": 5,
-      "sz_decimals": 0,
-      "volume_usd": 4468162.938889002,
-      "tier": 4,
-      "liquidity_score": 0.2
     },
     {
       "symbol": "ADA",
       "max_leverage": 10,
       "sz_decimals": 0,
-      "volume_usd": 4384352.46595,
+      "volume_usd": 4793106.672120001,
       "tier": 4,
       "liquidity_score": 0.2
     },
     {
-      "symbol": "DOGE",
+      "symbol": "LTC",
       "max_leverage": 10,
-      "sz_decimals": 0,
-      "volume_usd": 4182033.848187001,
-      "tier": 4,
-      "liquidity_score": 0.2
-    },
-    {
-      "symbol": "UNI",
-      "max_leverage": 10,
-      "sz_decimals": 1,
-      "volume_usd": 3890310.19773,
-      "tier": 4,
-      "liquidity_score": 0.2
-    },
-    {
-      "symbol": "WLD",
-      "max_leverage": 10,
-      "sz_decimals": 1,
-      "volume_usd": 3693122.9581339993,
-      "tier": 4,
-      "liquidity_score": 0.2
-    },
-    {
-      "symbol": "WLFI",
-      "max_leverage": 5,
-      "sz_decimals": 0,
-      "volume_usd": 3417063.3631429984,
-      "tier": 4,
-      "liquidity_score": 0.2
-    },
-    {
-      "symbol": "MON",
-      "max_leverage": 5,
-      "sz_decimals": 0,
-      "volume_usd": 3170383.943416,
-      "tier": 4,
-      "liquidity_score": 0.2
-    },
-    {
-      "symbol": "TAO",
-      "max_leverage": 5,
-      "sz_decimals": 3,
-      "volume_usd": 2988172.462279999,
+      "sz_decimals": 2,
+      "volume_usd": 4445898.103409999,
       "tier": 4,
       "liquidity_score": 0.2
     },
@@ -222,87 +150,47 @@
       "symbol": "BNB",
       "max_leverage": 10,
       "sz_decimals": 3,
-      "volume_usd": 2921680.8965800004,
+      "volume_usd": 4126387.6001799996,
       "tier": 4,
       "liquidity_score": 0.2
     },
     {
-      "symbol": "LINK",
+      "symbol": "kPEPE",
       "max_leverage": 10,
-      "sz_decimals": 1,
-      "volume_usd": 2656220.871980001,
+      "sz_decimals": 0,
+      "volume_usd": 3972138.1997290007,
       "tier": 4,
       "liquidity_score": 0.2
     },
     {
-      "symbol": "ZRO",
-      "max_leverage": 5,
-      "sz_decimals": 1,
-      "volume_usd": 2627886.3152310015,
-      "tier": 4,
-      "liquidity_score": 0.2
-    },
-    {
-      "symbol": "ARB",
-      "max_leverage": 10,
-      "sz_decimals": 1,
-      "volume_usd": 2433919.1564510004,
-      "tier": 4,
-      "liquidity_score": 0.2
-    },
-    {
-      "symbol": "AVAX",
-      "max_leverage": 10,
+      "symbol": "VVV",
+      "max_leverage": 3,
       "sz_decimals": 2,
-      "volume_usd": 2350284.0075310008,
+      "volume_usd": 3782316.9799300013,
       "tier": 4,
       "liquidity_score": 0.2
     },
     {
-      "symbol": "SUI",
+      "symbol": "WLD",
       "max_leverage": 10,
       "sz_decimals": 1,
-      "volume_usd": 2251593.535332,
+      "volume_usd": 3266830.080260999,
       "tier": 4,
       "liquidity_score": 0.2
     },
     {
-      "symbol": "ONDO",
+      "symbol": "DOGE",
       "max_leverage": 10,
       "sz_decimals": 0,
-      "volume_usd": 2196359.3425200004,
+      "volume_usd": 3010125.180937001,
       "tier": 4,
       "liquidity_score": 0.2
     },
     {
-      "symbol": "BABY",
-      "max_leverage": 3,
-      "sz_decimals": 0,
-      "volume_usd": 1956120.0439610002,
-      "tier": 4,
-      "liquidity_score": 0.2
-    },
-    {
-      "symbol": "GRASS",
-      "max_leverage": 3,
-      "sz_decimals": 1,
-      "volume_usd": 1800849.5353160002,
-      "tier": 4,
-      "liquidity_score": 0.2
-    },
-    {
-      "symbol": "FET",
+      "symbol": "XPL",
       "max_leverage": 5,
       "sz_decimals": 0,
-      "volume_usd": 1576234.5914070003,
-      "tier": 4,
-      "liquidity_score": 0.2
-    },
-    {
-      "symbol": "XLM",
-      "max_leverage": 5,
-      "sz_decimals": 0,
-      "volume_usd": 1562172.3757000004,
+      "volume_usd": 2985045.926357,
       "tier": 4,
       "liquidity_score": 0.2
     },
@@ -310,31 +198,87 @@
       "symbol": "JUP",
       "max_leverage": 10,
       "sz_decimals": 0,
-      "volume_usd": 1541345.21893,
+      "volume_usd": 2773635.4800000004,
       "tier": 4,
       "liquidity_score": 0.2
     },
     {
-      "symbol": "GRAM",
+      "symbol": "DYM",
+      "max_leverage": 3,
+      "sz_decimals": 1,
+      "volume_usd": 2744672.6458570007,
+      "tier": 4,
+      "liquidity_score": 0.2
+    },
+    {
+      "symbol": "WLFI",
       "max_leverage": 5,
       "sz_decimals": 0,
-      "volume_usd": 1497712.8778199998,
+      "volume_usd": 2352752.5581940003,
       "tier": 4,
       "liquidity_score": 0.2
     },
     {
-      "symbol": "CASHCAT",
-      "max_leverage": 3,
-      "sz_decimals": 0,
-      "volume_usd": 1443000.3675879994,
-      "tier": 4,
-      "liquidity_score": 0.2
-    },
-    {
-      "symbol": "BCH",
+      "symbol": "AVAX",
       "max_leverage": 10,
+      "sz_decimals": 2,
+      "volume_usd": 2267411.665708,
+      "tier": 4,
+      "liquidity_score": 0.2
+    },
+    {
+      "symbol": "UNI",
+      "max_leverage": 10,
+      "sz_decimals": 1,
+      "volume_usd": 2210839.68019,
+      "tier": 4,
+      "liquidity_score": 0.2
+    },
+    {
+      "symbol": "ALGO",
+      "max_leverage": 5,
+      "sz_decimals": 0,
+      "volume_usd": 2173122.0035999995,
+      "tier": 4,
+      "liquidity_score": 0.2
+    },
+    {
+      "symbol": "TAO",
+      "max_leverage": 5,
       "sz_decimals": 3,
-      "volume_usd": 1384500.6748000006,
+      "volume_usd": 2010540.03556,
+      "tier": 4,
+      "liquidity_score": 0.2
+    },
+    {
+      "symbol": "LINK",
+      "max_leverage": 10,
+      "sz_decimals": 1,
+      "volume_usd": 1948469.2760800002,
+      "tier": 4,
+      "liquidity_score": 0.2
+    },
+    {
+      "symbol": "SUI",
+      "max_leverage": 10,
+      "sz_decimals": 1,
+      "volume_usd": 1913230.2939200005,
+      "tier": 4,
+      "liquidity_score": 0.2
+    },
+    {
+      "symbol": "GRASS",
+      "max_leverage": 3,
+      "sz_decimals": 1,
+      "volume_usd": 1845361.9334849995,
+      "tier": 4,
+      "liquidity_score": 0.2
+    },
+    {
+      "symbol": "ARB",
+      "max_leverage": 10,
+      "sz_decimals": 1,
+      "volume_usd": 1837988.3796439993,
       "tier": 4,
       "liquidity_score": 0.2
     },
@@ -342,23 +286,47 @@
       "symbol": "FARTCOIN",
       "max_leverage": 10,
       "sz_decimals": 1,
-      "volume_usd": 1349864.3434359997,
+      "volume_usd": 1677102.5824659995,
       "tier": 4,
       "liquidity_score": 0.2
     },
     {
-      "symbol": "PAXG",
-      "max_leverage": 10,
-      "sz_decimals": 3,
-      "volume_usd": 1345323.8124,
+      "symbol": "CASHCAT",
+      "max_leverage": 3,
+      "sz_decimals": 0,
+      "volume_usd": 1551403.1491900005,
       "tier": 4,
       "liquidity_score": 0.2
     },
     {
-      "symbol": "DOT",
+      "symbol": "TRX",
       "max_leverage": 10,
+      "sz_decimals": 0,
+      "volume_usd": 1415622.5375999992,
+      "tier": 4,
+      "liquidity_score": 0.2
+    },
+    {
+      "symbol": "ONDO",
+      "max_leverage": 10,
+      "sz_decimals": 0,
+      "volume_usd": 1247554.9949499997,
+      "tier": 4,
+      "liquidity_score": 0.2
+    },
+    {
+      "symbol": "FET",
+      "max_leverage": 5,
+      "sz_decimals": 0,
+      "volume_usd": 1213420.3864699993,
+      "tier": 4,
+      "liquidity_score": 0.2
+    },
+    {
+      "symbol": "ZRO",
+      "max_leverage": 5,
       "sz_decimals": 1,
-      "volume_usd": 1321718.7620239991,
+      "volume_usd": 1140035.6217480002,
       "tier": 4,
       "liquidity_score": 0.2
     },
@@ -366,47 +334,7 @@
       "symbol": "CRV",
       "max_leverage": 10,
       "sz_decimals": 1,
-      "volume_usd": 1314492.781972,
-      "tier": 4,
-      "liquidity_score": 0.2
-    },
-    {
-      "symbol": "APE",
-      "max_leverage": 5,
-      "sz_decimals": 1,
-      "volume_usd": 1281312.980778,
-      "tier": 4,
-      "liquidity_score": 0.2
-    },
-    {
-      "symbol": "XTEN",
-      "max_leverage": 3,
-      "sz_decimals": 0,
-      "volume_usd": 1112926.48875,
-      "tier": 4,
-      "liquidity_score": 0.2
-    },
-    {
-      "symbol": "BLUR",
-      "max_leverage": 3,
-      "sz_decimals": 0,
-      "volume_usd": 1103673.3867089998,
-      "tier": 4,
-      "liquidity_score": 0.2
-    },
-    {
-      "symbol": "AERO",
-      "max_leverage": 3,
-      "sz_decimals": 0,
-      "volume_usd": 1102117.3993899995,
-      "tier": 4,
-      "liquidity_score": 0.2
-    },
-    {
-      "symbol": "ZETA",
-      "max_leverage": 3,
-      "sz_decimals": 1,
-      "volume_usd": 1073138.7492669998,
+      "volume_usd": 1137120.857351,
       "tier": 4,
       "liquidity_score": 0.2
     }
