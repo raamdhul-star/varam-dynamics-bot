@@ -2,107 +2,29 @@
   "offset": 262981543,
   "sigs": [
     {
+      "symbol": "WIF",
+      "direction": "short",
+      "interval": "4h",
+      "score": 7.82,
+      "entry": 0.099183,
+      "sl": 0.10369618,
+      "tp": 0.09015664,
+      "sl_pct": 4.55,
+      "rr": 2.0,
+      "bar_time": "2026-12-15 12:00:00+00:00",
+      "source": "hyperliquid"
+    },
+    {
       "symbol": "BNB",
       "direction": "short",
-      "interval": "1h",
-      "score": 8.3,
-      "entry": 432.06,
-      "sl": 438.01285714,
-      "tp": 420.15428572,
-      "sl_pct": 1.378,
+      "interval": "1w",
+      "score": 7.72,
+      "entry": 457.76,
+      "sl": 565.82107144,
+      "tp": 241.63785712,
+      "sl_pct": 23.606,
       "rr": 2.0,
-      "bar_time": "2026-12-14 22:00:00+00:00",
-      "source": "hyperliquid"
-    },
-    {
-      "symbol": "BTC",
-      "direction": "short",
-      "interval": "1h",
-      "score": 7.88,
-      "entry": 45310.0,
-      "sl": 45999.03571429,
-      "tp": 43931.92857142,
-      "sl_pct": 1.521,
-      "rr": 2.0,
-      "bar_time": "2026-12-14 22:00:00+00:00",
-      "source": "hyperliquid"
-    },
-    {
-      "symbol": "ETH",
-      "direction": "short",
-      "interval": "1h",
-      "score": 7.88,
-      "entry": 1375.2,
-      "sl": 1401.94285714,
-      "tp": 1321.71428572,
-      "sl_pct": 1.945,
-      "rr": 2.0,
-      "bar_time": "2026-12-14 22:00:00+00:00",
-      "source": "hyperliquid"
-    },
-    {
-      "symbol": "FARTCOIN",
-      "direction": "short",
-      "interval": "1h",
-      "score": 7.7,
-      "entry": 0.05415,
-      "sl": 0.05558464,
-      "tp": 0.05128072,
-      "sl_pct": 2.649,
-      "rr": 2.0,
-      "bar_time": "2026-12-14 22:00:00+00:00",
-      "source": "hyperliquid"
-    },
-    {
-      "symbol": "AVAX",
-      "direction": "short",
-      "interval": "1h",
-      "score": 7.7,
-      "entry": 5.5113,
-      "sl": 5.59609286,
-      "tp": 5.34171428,
-      "sl_pct": 1.539,
-      "rr": 2.0,
-      "bar_time": "2026-12-14 22:00:00+00:00",
-      "source": "hyperliquid"
-    },
-    {
-      "symbol": "DOGE",
-      "direction": "short",
-      "interval": "1h",
-      "score": 7.68,
-      "entry": 0.045409,
-      "sl": 0.04615944,
-      "tp": 0.04390812,
-      "sl_pct": 1.653,
-      "rr": 2.0,
-      "bar_time": "2026-12-14 22:00:00+00:00",
-      "source": "hyperliquid"
-    },
-    {
-      "symbol": "ZEC",
-      "direction": "short",
-      "interval": "1h",
-      "score": 7.58,
-      "entry": 633.13,
-      "sl": 657.1075,
-      "tp": 585.175,
-      "sl_pct": 3.787,
-      "rr": 2.0,
-      "bar_time": "2026-12-14 22:00:00+00:00",
-      "source": "hyperliquid"
-    },
-    {
-      "symbol": "SOL",
-      "direction": "short",
-      "interval": "1h",
-      "score": 7.58,
-      "entry": 55.2,
-      "sl": 56.22289286,
-      "tp": 53.15421428,
-      "sl_pct": 1.853,
-      "rr": 2.0,
-      "bar_time": "2026-12-14 22:00:00+00:00",
+      "bar_time": "2026-12-03 00:00:00+00:00",
       "source": "hyperliquid"
     }
   ],
@@ -111,13 +33,6 @@
   "setup": null,
   "trades": {},
   "alerted": {
-    "WLD_short_1h_2026-11-10 13:00:00+00:00": "2026-11-10T15:52:44.523835+00:00",
-    "ETH_short_1h_2026-11-10 13:00:00+00:00": "2026-11-10T15:52:44.523835+00:00",
-    "BNB_short_1h_2026-11-10 13:00:00+00:00": "2026-11-10T15:52:44.523835+00:00",
-    "XRP_short_1h_2026-11-10 13:00:00+00:00": "2026-11-10T15:52:44.523835+00:00",
-    "LIT_long_1h_2026-11-10 14:00:00+00:00": "2026-11-10T15:52:44.523835+00:00",
-    "BTC_short_1h_2026-11-10 13:00:00+00:00": "2026-11-10T15:52:44.523835+00:00",
-    "SOL_short_1h_2026-11-10 13:00:00+00:00": "2026-11-10T15:52:44.523835+00:00",
     "ENA_short_4h_2026-11-10 12:00:00+00:00": "2026-11-10T21:30:33.480458+00:00",
     "NEAR_short_4h_2026-11-10 12:00:00+00:00": "2026-11-10T21:30:33.480458+00:00",
     "ZEC_short_4h_2026-11-10 12:00:00+00:00": "2026-11-11T01:32:03.893432+00:00",
@@ -245,9 +160,42 @@
     "AVAX_short_1h_2026-12-14 22:00:00+00:00": "2026-12-14T23:51:44.353703+00:00",
     "DOGE_short_1h_2026-12-14 22:00:00+00:00": "2026-12-14T23:51:44.353703+00:00",
     "ZEC_short_1h_2026-12-14 22:00:00+00:00": "2026-12-14T23:51:44.353703+00:00",
-    "SOL_short_1h_2026-12-14 22:00:00+00:00": "2026-12-14T23:51:44.353703+00:00"
+    "SOL_short_1h_2026-12-14 22:00:00+00:00": "2026-12-14T23:51:44.353703+00:00",
+    "WIF_short_4h_2026-12-15 12:00:00+00:00": "2026-12-15T17:08:51.693554+00:00",
+    "BNB_short_1w_2026-12-03 00:00:00+00:00": "2026-12-15T17:08:51.693554+00:00"
   },
   "batches": {
+    "4260": {
+      "time": "2026-12-15T17:08:51.693554+00:00",
+      "sigs": [
+        {
+          "symbol": "WIF",
+          "direction": "short",
+          "interval": "4h",
+          "score": 7.82,
+          "entry": 0.099183,
+          "sl": 0.10369618,
+          "tp": 0.09015664,
+          "sl_pct": 4.55,
+          "rr": 2.0,
+          "bar_time": "2026-12-15 12:00:00+00:00",
+          "source": "hyperliquid"
+        },
+        {
+          "symbol": "BNB",
+          "direction": "short",
+          "interval": "1w",
+          "score": 7.72,
+          "entry": 457.76,
+          "sl": 565.82107144,
+          "tp": 241.63785712,
+          "sl_pct": 23.606,
+          "rr": 2.0,
+          "bar_time": "2026-12-03 00:00:00+00:00",
+          "source": "hyperliquid"
+        }
+      ]
+    },
     "4248": {
       "time": "2026-12-14T23:51:44.353703+00:00",
       "sigs": [
@@ -715,115 +663,6 @@
           "sl_pct": 2.924,
           "rr": 2.0,
           "bar_time": "2026-12-01 22:00:00+00:00",
-          "source": "hyperliquid"
-        }
-      ]
-    },
-    "4060": {
-      "time": "2026-12-01T05:16:01.142814+00:00",
-      "sigs": [
-        {
-          "symbol": "ETH",
-          "direction": "long",
-          "interval": "1h",
-          "score": 8.57,
-          "entry": 1688.1,
-          "sl": 1658.97857143,
-          "tp": 1746.34285714,
-          "sl_pct": 1.725,
-          "rr": 2.0,
-          "bar_time": "2026-12-01 02:00:00+00:00",
-          "source": "hyperliquid"
-        },
-        {
-          "symbol": "NEAR",
-          "direction": "long",
-          "interval": "1h",
-          "score": 8.07,
-          "entry": 3.2629,
-          "sl": 3.16079286,
-          "tp": 3.46711428,
-          "sl_pct": 3.129,
-          "rr": 2.0,
-          "bar_time": "2026-12-01 02:00:00+00:00",
-          "source": "hyperliquid"
-        },
-        {
-          "symbol": "ENA",
-          "direction": "long",
-          "interval": "1h",
-          "score": 8.07,
-          "entry": 0.10702,
-          "sl": 0.10397554,
-          "tp": 0.11310892,
-          "sl_pct": 2.845,
-          "rr": 2.0,
-          "bar_time": "2026-12-01 02:00:00+00:00",
-          "source": "hyperliquid"
-        },
-        {
-          "symbol": "ZEC",
-          "direction": "long",
-          "interval": "4h",
-          "score": 7.87,
-          "entry": 845.14,
-          "sl": 796.90642856,
-          "tp": 941.60714288,
-          "sl_pct": 5.707,
-          "rr": 2.0,
-          "bar_time": "2026-11-30 20:00:00+00:00",
-          "source": "hyperliquid"
-        },
-        {
-          "symbol": "HYPE",
-          "direction": "long",
-          "interval": "1h",
-          "score": 7.77,
-          "entry": 69.014,
-          "sl": 67.14382143,
-          "tp": 72.75435714,
-          "sl_pct": 2.71,
-          "rr": 2.0,
-          "bar_time": "2026-12-01 02:00:00+00:00",
-          "source": "hyperliquid"
-        },
-        {
-          "symbol": "AAVE",
-          "direction": "long",
-          "interval": "1h",
-          "score": 7.77,
-          "entry": 96.762,
-          "sl": 94.79646429,
-          "tp": 100.69307142,
-          "sl_pct": 2.031,
-          "rr": 2.0,
-          "bar_time": "2026-12-01 02:00:00+00:00",
-          "source": "hyperliquid"
-        },
-        {
-          "symbol": "ARB",
-          "direction": "long",
-          "interval": "1h",
-          "score": 7.77,
-          "entry": 0.11672,
-          "sl": 0.11392571,
-          "tp": 0.12230858,
-          "sl_pct": 2.394,
-          "rr": 2.0,
-          "bar_time": "2026-12-01 02:00:00+00:00",
-          "source": "hyperliquid"
-        },
-        {
-          "symbol": "ZRO",
-          "direction": "long",
-          "interval": "1h",
-          "score": 7.57,
-          "entry": 1.1429,
-          "sl": 1.10713571,
-          "tp": 1.21442858,
-          "sl_pct": 3.129,
-          "rr": 2.0,
-          "bar_time": "2026-12-01 02:00:00+00:00",
           "source": "hyperliquid"
         }
       ]
@@ -6936,19 +6775,19 @@
       "symbol": "WIF",
       "direction": "short",
       "interval": "4h",
-      "first_seen": "2026-12-05T11:17:58.030944+00:00",
-      "last_seen": "2026-12-05T11:17:58.030944+00:00",
-      "last_bar_time": "2026-12-04 20:00:00+00:00",
-      "entry": 0.11518,
-      "target": 0.09119072,
-      "stop": 0.12717464,
-      "score": 7.7,
+      "first_seen": "2026-12-15T17:08:51.693554+00:00",
+      "last_seen": "2026-12-15T17:08:51.693554+00:00",
+      "last_bar_time": "2026-12-15 12:00:00+00:00",
+      "entry": 0.099183,
+      "target": 0.09015664,
+      "stop": 0.10369618,
+      "score": 7.82,
       "rr": 2.0,
       "risk_emoji": "\ud83d\udfe1",
       "status": "active",
       "lifecycle_label": "new",
-      "last_alerted_at": "2026-12-05T11:17:58.030944+00:00",
-      "alert_count": 3
+      "last_alerted_at": "2026-12-15T17:08:51.693554+00:00",
+      "alert_count": 4
     },
     "OP|long|4h": {
       "symbol": "OP",
@@ -7128,6 +6967,24 @@
       "status": "active",
       "lifecycle_label": "new",
       "last_alerted_at": "2026-12-05T19:38:07.288083+00:00",
+      "alert_count": 1
+    },
+    "BNB|short|1w": {
+      "symbol": "BNB",
+      "direction": "short",
+      "interval": "1w",
+      "first_seen": "2026-12-15T17:08:51.693554+00:00",
+      "last_seen": "2026-12-15T17:08:51.693554+00:00",
+      "last_bar_time": "2026-12-03 00:00:00+00:00",
+      "entry": 457.76,
+      "target": 241.63785712,
+      "stop": 565.82107144,
+      "score": 7.72,
+      "rr": 2.0,
+      "risk_emoji": "\ud83d\udfe1",
+      "status": "active",
+      "lifecycle_label": "new",
+      "last_alerted_at": "2026-12-15T17:08:51.693554+00:00",
       "alert_count": 1
     }
   }
