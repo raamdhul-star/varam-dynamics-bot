@@ -2,16 +2,29 @@
   "offset": 262981543,
   "sigs": [
     {
+      "symbol": "WLD",
+      "direction": "long",
+      "interval": "1d",
+      "score": 7.61,
+      "entry": 0.22132,
+      "sl": 0.19123,
+      "tp": 0.2815,
+      "sl_pct": 13.596,
+      "rr": 2.0,
+      "bar_time": "2026-12-17 00:00:00+00:00",
+      "source": "hyperliquid"
+    },
+    {
       "symbol": "HYPE",
       "direction": "short",
       "interval": "1h",
       "score": 7.58,
-      "entry": 63.97,
-      "sl": 65.36757144,
-      "tp": 61.17485712,
-      "sl_pct": 2.185,
+      "entry": 62.547,
+      "sl": 64.00414286,
+      "tp": 59.63271428,
+      "sl_pct": 2.33,
       "rr": 2.0,
-      "bar_time": "2026-12-17 21:00:00+00:00",
+      "bar_time": "2026-12-17 23:00:00+00:00",
       "source": "hyperliquid"
     }
   ],
@@ -147,9 +160,42 @@
     "SOL_short_1h_2026-12-14 22:00:00+00:00": "2026-12-14T23:51:44.353703+00:00",
     "WIF_short_4h_2026-12-15 12:00:00+00:00": "2026-12-15T17:08:51.693554+00:00",
     "BNB_short_1w_2026-12-03 00:00:00+00:00": "2026-12-15T17:08:51.693554+00:00",
-    "HYPE_short_1h_2026-12-17 21:00:00+00:00": "2026-12-17T23:12:31.300124+00:00"
+    "HYPE_short_1h_2026-12-17 21:00:00+00:00": "2026-12-17T23:12:31.300124+00:00",
+    "WLD_long_1d_2026-12-17 00:00:00+00:00": "2026-12-18T02:51:18.212450+00:00",
+    "HYPE_short_1h_2026-12-17 23:00:00+00:00": "2026-12-18T02:51:18.212450+00:00"
   },
   "batches": {
+    "4299": {
+      "time": "2026-12-18T02:51:18.212450+00:00",
+      "sigs": [
+        {
+          "symbol": "WLD",
+          "direction": "long",
+          "interval": "1d",
+          "score": 7.61,
+          "entry": 0.22132,
+          "sl": 0.19123,
+          "tp": 0.2815,
+          "sl_pct": 13.596,
+          "rr": 2.0,
+          "bar_time": "2026-12-17 00:00:00+00:00",
+          "source": "hyperliquid"
+        },
+        {
+          "symbol": "HYPE",
+          "direction": "short",
+          "interval": "1h",
+          "score": 7.58,
+          "entry": 62.547,
+          "sl": 64.00414286,
+          "tp": 59.63271428,
+          "sl_pct": 2.33,
+          "rr": 2.0,
+          "bar_time": "2026-12-17 23:00:00+00:00",
+          "source": "hyperliquid"
+        }
+      ]
+    },
     "4293": {
       "time": "2026-12-17T23:12:31.300124+00:00",
       "sigs": [
@@ -591,63 +637,6 @@
           "sl_pct": 4.406,
           "rr": 2.0,
           "bar_time": "2026-12-04 18:00:00+00:00",
-          "source": "hyperliquid"
-        }
-      ]
-    },
-    "4104": {
-      "time": "2026-12-03T21:54:41.243809+00:00",
-      "sigs": [
-        {
-          "symbol": "AVAX",
-          "direction": "short",
-          "interval": "4h",
-          "score": 7.92,
-          "entry": 6.1296,
-          "sl": 6.33015,
-          "tp": 5.7285,
-          "sl_pct": 3.272,
-          "rr": 2.0,
-          "bar_time": "2026-12-03 04:00:00+00:00",
-          "source": "hyperliquid"
-        },
-        {
-          "symbol": "ZEC",
-          "direction": "long",
-          "interval": "1h",
-          "score": 7.77,
-          "entry": 922.48,
-          "sl": 858.95821429,
-          "tp": 1049.52357142,
-          "sl_pct": 6.886,
-          "rr": 2.0,
-          "bar_time": "2026-12-03 18:00:00+00:00",
-          "source": "hyperliquid"
-        },
-        {
-          "symbol": "TRUMP",
-          "direction": "short",
-          "interval": "1w",
-          "score": 7.52,
-          "entry": 0.77489,
-          "sl": 1.33909464,
-          "tp": -0.35351928,
-          "sl_pct": 72.811,
-          "rr": 2.0,
-          "bar_time": "2026-11-26 00:00:00+00:00",
-          "source": "hyperliquid"
-        },
-        {
-          "symbol": "LDO",
-          "direction": "short",
-          "interval": "4h",
-          "score": 7.5,
-          "entry": 0.22554,
-          "sl": 0.2335875,
-          "tp": 0.209445,
-          "sl_pct": 3.568,
-          "rr": 2.0,
-          "bar_time": "2026-12-03 04:00:00+00:00",
           "source": "hyperliquid"
         }
       ]
@@ -1361,18 +1350,18 @@
       "direction": "short",
       "interval": "1h",
       "first_seen": "2026-12-17T23:12:31.300124+00:00",
-      "last_seen": "2026-12-17T23:12:31.300124+00:00",
-      "last_bar_time": "2026-12-17 21:00:00+00:00",
-      "entry": 63.97,
-      "target": 61.17485712,
-      "stop": 65.36757144,
+      "last_seen": "2026-12-18T02:51:18.212450+00:00",
+      "last_bar_time": "2026-12-17 23:00:00+00:00",
+      "entry": 62.547,
+      "target": 59.63271428,
+      "stop": 64.00414286,
       "score": 7.58,
       "rr": 2.0,
       "risk_emoji": "\ud83d\udfe1",
       "status": "active",
-      "lifecycle_label": "new",
-      "last_alerted_at": "2026-12-17T23:12:31.300124+00:00",
-      "alert_count": 36
+      "lifecycle_label": "continuing",
+      "last_alerted_at": "2026-12-18T02:51:18.212450+00:00",
+      "alert_count": 37
     },
     "NEAR|short|1h": {
       "symbol": "NEAR",
@@ -6742,19 +6731,19 @@
       "symbol": "WLD",
       "direction": "long",
       "interval": "1d",
-      "first_seen": "2026-10-03T00:04:18.199483+00:00",
-      "last_seen": "2026-10-03T00:04:18.199483+00:00",
-      "last_bar_time": "2026-10-02 00:00:00+00:00",
-      "entry": 0.55684,
-      "target": 0.74772142,
-      "stop": 0.46139929,
-      "score": 7.63,
+      "first_seen": "2026-12-18T02:51:18.212450+00:00",
+      "last_seen": "2026-12-18T02:51:18.212450+00:00",
+      "last_bar_time": "2026-12-17 00:00:00+00:00",
+      "entry": 0.22132,
+      "target": 0.2815,
+      "stop": 0.19123,
+      "score": 7.61,
       "rr": 2.0,
       "risk_emoji": "\ud83d\udfe1",
       "status": "active",
       "lifecycle_label": "new",
-      "last_alerted_at": "2026-10-03T00:04:18.199483+00:00",
-      "alert_count": 1
+      "last_alerted_at": "2026-12-18T02:51:18.212450+00:00",
+      "alert_count": 2
     },
     "WIF|short|4h": {
       "symbol": "WIF",
