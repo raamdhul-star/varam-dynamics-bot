@@ -2,42 +2,29 @@
   "offset": 262981543,
   "sigs": [
     {
+      "symbol": "TAO",
+      "direction": "long",
+      "interval": "1h",
+      "score": 8.07,
+      "entry": 168.58,
+      "sl": 164.46357144,
+      "tp": 176.81285712,
+      "sl_pct": 2.442,
+      "rr": 2.0,
+      "bar_time": "2026-12-19 00:00:00+00:00",
+      "source": "hyperliquid"
+    },
+    {
       "symbol": "ETH",
       "direction": "long",
       "interval": "1h",
       "score": 7.88,
-      "entry": 1462.0,
-      "sl": 1436.30714286,
-      "tp": 1513.38571428,
-      "sl_pct": 1.757,
+      "entry": 1542.9,
+      "sl": 1505.12142856,
+      "tp": 1618.45714288,
+      "sl_pct": 2.449,
       "rr": 2.0,
-      "bar_time": "2026-12-18 14:00:00+00:00",
-      "source": "hyperliquid"
-    },
-    {
-      "symbol": "SOL",
-      "direction": "long",
-      "interval": "1h",
-      "score": 7.88,
-      "entry": 55.577,
-      "sl": 54.76667856,
-      "tp": 57.19764288,
-      "sl_pct": 1.458,
-      "rr": 2.0,
-      "bar_time": "2026-12-18 14:00:00+00:00",
-      "source": "hyperliquid"
-    },
-    {
-      "symbol": "ZEC",
-      "direction": "long",
-      "interval": "1h",
-      "score": 7.58,
-      "entry": 651.07,
-      "sl": 637.37928571,
-      "tp": 678.45142858,
-      "sl_pct": 2.103,
-      "rr": 2.0,
-      "bar_time": "2026-12-18 14:00:00+00:00",
+      "bar_time": "2026-12-19 00:00:00+00:00",
       "source": "hyperliquid"
     }
   ],
@@ -46,8 +33,6 @@
   "setup": null,
   "trades": {},
   "alerted": {
-    "XRP_short_1h_2026-11-13 15:00:00+00:00": "2026-11-13T18:11:51.852255+00:00",
-    "WLD_short_4h_2026-11-13 12:00:00+00:00": "2026-11-13T18:11:51.852255+00:00",
     "HYPE_short_1h_2026-11-14 03:00:00+00:00": "2026-11-14T04:20:58.936263+00:00",
     "ENA_short_1h_2026-11-14 03:00:00+00:00": "2026-11-14T04:20:58.936263+00:00",
     "SOL_short_4h_2026-11-13 20:00:00+00:00": "2026-11-14T04:20:58.936263+00:00",
@@ -175,9 +160,42 @@
     "HYPE_short_1h_2026-12-17 23:00:00+00:00": "2026-12-18T02:51:18.212450+00:00",
     "ETH_long_1h_2026-12-18 14:00:00+00:00": "2026-12-18T15:28:22.895176+00:00",
     "SOL_long_1h_2026-12-18 14:00:00+00:00": "2026-12-18T15:28:22.895176+00:00",
-    "ZEC_long_1h_2026-12-18 14:00:00+00:00": "2026-12-18T15:28:22.895176+00:00"
+    "ZEC_long_1h_2026-12-18 14:00:00+00:00": "2026-12-18T15:28:22.895176+00:00",
+    "TAO_long_1h_2026-12-19 00:00:00+00:00": "2026-12-19T03:14:32.900208+00:00",
+    "ETH_long_1h_2026-12-19 00:00:00+00:00": "2026-12-19T03:14:32.900208+00:00"
   },
   "batches": {
+    "4333": {
+      "time": "2026-12-19T03:14:32.900208+00:00",
+      "sigs": [
+        {
+          "symbol": "TAO",
+          "direction": "long",
+          "interval": "1h",
+          "score": 8.07,
+          "entry": 168.58,
+          "sl": 164.46357144,
+          "tp": 176.81285712,
+          "sl_pct": 2.442,
+          "rr": 2.0,
+          "bar_time": "2026-12-19 00:00:00+00:00",
+          "source": "hyperliquid"
+        },
+        {
+          "symbol": "ETH",
+          "direction": "long",
+          "interval": "1h",
+          "score": 7.88,
+          "entry": 1542.9,
+          "sl": 1505.12142856,
+          "tp": 1618.45714288,
+          "sl_pct": 2.449,
+          "rr": 2.0,
+          "bar_time": "2026-12-19 00:00:00+00:00",
+          "source": "hyperliquid"
+        }
+      ]
+    },
     "4316": {
       "time": "2026-12-18T15:28:22.895176+00:00",
       "sigs": [
@@ -570,102 +588,6 @@
           "source": "hyperliquid"
         }
       ]
-    },
-    "4123": {
-      "time": "2026-12-05T02:09:21.606128+00:00",
-      "sigs": [
-        {
-          "symbol": "AVAX",
-          "direction": "short",
-          "interval": "4h",
-          "score": 9.52,
-          "entry": 5.4368,
-          "sl": 5.880125,
-          "tp": 4.55015,
-          "sl_pct": 8.154,
-          "rr": 2.0,
-          "bar_time": "2026-12-04 20:00:00+00:00",
-          "source": "hyperliquid"
-        },
-        {
-          "symbol": "ETH",
-          "direction": "short",
-          "interval": "4h",
-          "score": 8.8,
-          "entry": 1413.7,
-          "sl": 1524.175,
-          "tp": 1192.75,
-          "sl_pct": 7.815,
-          "rr": 2.0,
-          "bar_time": "2026-12-04 20:00:00+00:00",
-          "source": "hyperliquid"
-        },
-        {
-          "symbol": "ENA",
-          "direction": "short",
-          "interval": "4h",
-          "score": 8.3,
-          "entry": 0.085059,
-          "sl": 0.0953491,
-          "tp": 0.0644788,
-          "sl_pct": 12.098,
-          "rr": 2.0,
-          "bar_time": "2026-12-04 20:00:00+00:00",
-          "source": "hyperliquid"
-        },
-        {
-          "symbol": "NEAR",
-          "direction": "short",
-          "interval": "4h",
-          "score": 8.2,
-          "entry": 2.9487,
-          "sl": 3.31628571,
-          "tp": 2.21352858,
-          "sl_pct": 12.466,
-          "rr": 2.0,
-          "bar_time": "2026-12-04 20:00:00+00:00",
-          "source": "hyperliquid"
-        },
-        {
-          "symbol": "PENDLE",
-          "direction": "short",
-          "interval": "4h",
-          "score": 8.0,
-          "entry": 0.95285,
-          "sl": 1.04405,
-          "tp": 0.77045,
-          "sl_pct": 9.571,
-          "rr": 2.0,
-          "bar_time": "2026-12-04 20:00:00+00:00",
-          "source": "hyperliquid"
-        },
-        {
-          "symbol": "XPL",
-          "direction": "short",
-          "interval": "4h",
-          "score": 7.79,
-          "entry": 0.030026,
-          "sl": 0.03513006,
-          "tp": 0.01981788,
-          "sl_pct": 16.999,
-          "rr": 2.0,
-          "bar_time": "2026-12-04 20:00:00+00:00",
-          "source": "hyperliquid"
-        },
-        {
-          "symbol": "LTC",
-          "direction": "short",
-          "interval": "1h",
-          "score": 7.68,
-          "entry": 33.896,
-          "sl": 35.28896429,
-          "tp": 31.11007142,
-          "sl_pct": 4.11,
-          "rr": 2.0,
-          "bar_time": "2026-12-04 22:00:00+00:00",
-          "source": "hyperliquid"
-        }
-      ]
     }
   },
   "calls": {
@@ -1016,18 +938,18 @@
       "direction": "long",
       "interval": "1h",
       "first_seen": "2026-12-18T15:28:22.895176+00:00",
-      "last_seen": "2026-12-18T15:28:22.895176+00:00",
-      "last_bar_time": "2026-12-18 14:00:00+00:00",
-      "entry": 1462.0,
-      "target": 1513.38571428,
-      "stop": 1436.30714286,
+      "last_seen": "2026-12-19T03:14:32.900208+00:00",
+      "last_bar_time": "2026-12-19 00:00:00+00:00",
+      "entry": 1542.9,
+      "target": 1618.45714288,
+      "stop": 1505.12142856,
       "score": 7.88,
       "rr": 2.0,
       "risk_emoji": "\ud83d\udfe1",
       "status": "active",
-      "lifecycle_label": "new",
-      "last_alerted_at": "2026-12-18T15:28:22.895176+00:00",
-      "alert_count": 35
+      "lifecycle_label": "continuing",
+      "last_alerted_at": "2026-12-19T03:14:32.900208+00:00",
+      "alert_count": 36
     },
     "JTO|long|1h": {
       "symbol": "JTO",
@@ -2815,19 +2737,19 @@
       "symbol": "TAO",
       "direction": "long",
       "interval": "1h",
-      "first_seen": "2026-10-21T15:42:24.168793+00:00",
-      "last_seen": "2026-10-21T15:42:24.168793+00:00",
-      "last_bar_time": "2026-10-21 14:00:00+00:00",
-      "entry": 276.14,
-      "target": 285.15285714,
-      "stop": 271.63357143,
-      "score": 7.7,
+      "first_seen": "2026-12-19T03:14:32.900208+00:00",
+      "last_seen": "2026-12-19T03:14:32.900208+00:00",
+      "last_bar_time": "2026-12-19 00:00:00+00:00",
+      "entry": 168.58,
+      "target": 176.81285712,
+      "stop": 164.46357144,
+      "score": 8.07,
       "rr": 2.0,
-      "risk_emoji": "\ud83d\udfe1",
+      "risk_emoji": "\ud83d\udfe2",
       "status": "active",
       "lifecycle_label": "new",
-      "last_alerted_at": "2026-10-21T15:42:24.168793+00:00",
-      "alert_count": 22
+      "last_alerted_at": "2026-12-19T03:14:32.900208+00:00",
+      "alert_count": 23
     },
     "TAO|short|1h": {
       "symbol": "TAO",
