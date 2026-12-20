@@ -2017,7 +2017,8 @@
     "aster|SOLUSDT|long|1h|2026-12-19 05:00:00+00:00": "2026-12-19T06:13:35.219610+00:00",
     "aster|OPENAIUSDT|long|1h|2026-12-19 15:00:00+00:00": "2026-12-19T16:57:44.349451+00:00",
     "aster|ASTERUSDT|long|1h|2026-12-20 13:00:00+00:00": "2026-12-20T14:27:00.588150+00:00",
-    "aster|HYPEUSDT|long|1h|2026-12-20 13:00:00+00:00": "2026-12-20T14:27:00.588150+00:00"
+    "aster|HYPEUSDT|long|1h|2026-12-20 13:00:00+00:00": "2026-12-20T14:27:00.588150+00:00",
+    "aster|ASTERUSDT|short|1h|2026-12-20 17:00:00+00:00": "2026-12-20T19:17:04.564939+00:00"
   },
   "calls": {
     "aster|ETHUSDT|long|4h": {
@@ -2708,19 +2709,19 @@
       "symbol": "ASTERUSDT",
       "direction": "short",
       "interval": "1h",
-      "first_seen": "2026-12-03T04:54:01.250377+00:00",
-      "last_seen": "2026-12-03T04:54:01.250377+00:00",
-      "last_bar_time": "2026-12-03 03:00:00+00:00",
-      "entry": 0.4712,
-      "target": 0.45714288,
-      "stop": 0.47822856,
-      "score": 6.28,
+      "first_seen": "2026-12-20T19:17:04.564939+00:00",
+      "last_seen": "2026-12-20T19:17:04.564939+00:00",
+      "last_bar_time": "2026-12-20 17:00:00+00:00",
+      "entry": 0.3981,
+      "target": 0.37690712,
+      "stop": 0.40869644,
+      "score": 5.98,
       "rr": 2.0,
-      "risk_emoji": "\ud83d\udfe1",
+      "risk_emoji": "\ud83d\udfe0",
       "status": "active",
       "lifecycle_label": "new",
-      "last_alerted_at": "2026-12-03T04:54:01.250377+00:00",
-      "alert_count": 50
+      "last_alerted_at": "2026-12-20T19:17:04.564939+00:00",
+      "alert_count": 51
     },
     "aster|ETHUSDT|long|1h": {
       "symbol": "ETHUSDT",
