@@ -2056,7 +2056,8 @@
     "aster|HYPEUSDT|short|1h|2026-12-26 02:00:00+00:00": "2026-12-26T05:44:42.832609+00:00",
     "aster|NVDAUSDT|short|4h|2026-12-26 00:00:00+00:00": "2026-12-26T05:44:42.832609+00:00",
     "aster|MSTRUSDT|long|1h|2026-12-26 10:00:00+00:00": "2026-12-26T12:54:00.184655+00:00",
-    "aster|SPXUSDT|short|1h|2026-12-26 10:00:00+00:00": "2026-12-26T12:54:00.184655+00:00"
+    "aster|SPXUSDT|short|1h|2026-12-26 10:00:00+00:00": "2026-12-26T12:54:00.184655+00:00",
+    "aster|SPXUSDT|short|1h|2026-12-26 19:00:00+00:00": "2026-12-26T21:43:29.399345+00:00"
   },
   "calls": {
     "aster|ETHUSDT|long|4h": {
@@ -2118,18 +2119,18 @@
       "direction": "short",
       "interval": "1h",
       "first_seen": "2026-12-26T12:54:00.184655+00:00",
-      "last_seen": "2026-12-26T12:54:00.184655+00:00",
-      "last_bar_time": "2026-12-26 10:00:00+00:00",
-      "entry": 0.2657,
-      "target": 0.26085712,
-      "stop": 0.26812144,
-      "score": 6.78,
+      "last_seen": "2026-12-26T21:43:29.399345+00:00",
+      "last_bar_time": "2026-12-26 19:00:00+00:00",
+      "entry": 0.2612,
+      "target": 0.25877858,
+      "stop": 0.26241071,
+      "score": 7.77,
       "rr": 2.0,
       "risk_emoji": "\ud83d\udfe1",
       "status": "active",
-      "lifecycle_label": "new",
-      "last_alerted_at": "2026-12-26T12:54:00.184655+00:00",
-      "alert_count": 94
+      "lifecycle_label": "continuing",
+      "last_alerted_at": "2026-12-26T21:43:29.399345+00:00",
+      "alert_count": 95
     },
     "aster|SPCXUSDT|long|4h": {
       "symbol": "SPCXUSDT",
