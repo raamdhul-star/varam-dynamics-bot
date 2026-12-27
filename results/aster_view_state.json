@@ -2059,7 +2059,9 @@
     "aster|SPXUSDT|short|1h|2026-12-26 10:00:00+00:00": "2026-12-26T12:54:00.184655+00:00",
     "aster|SPXUSDT|short|1h|2026-12-26 19:00:00+00:00": "2026-12-26T21:43:29.399345+00:00",
     "aster|ASTERUSDT|short|1h|2026-12-27 00:00:00+00:00": "2026-12-27T01:27:46.885447+00:00",
-    "aster|SPXUSDT|short|4h|2026-12-26 16:00:00+00:00": "2026-12-27T01:27:46.885447+00:00"
+    "aster|SPXUSDT|short|4h|2026-12-26 16:00:00+00:00": "2026-12-27T01:27:46.885447+00:00",
+    "aster|SOLUSDT|short|1h|2026-12-27 13:00:00+00:00": "2026-12-27T16:04:47.370731+00:00",
+    "aster|ASTERUSDT|short|1h|2026-12-27 13:00:00+00:00": "2026-12-27T16:04:47.370731+00:00"
   },
   "calls": {
     "aster|ETHUSDT|long|4h": {
@@ -2480,19 +2482,19 @@
       "symbol": "SOLUSDT",
       "direction": "short",
       "interval": "1h",
-      "first_seen": "2026-11-30T15:17:17.923893+00:00",
-      "last_seen": "2026-11-30T15:17:17.923893+00:00",
-      "last_bar_time": "2026-11-30 13:00:00+00:00",
-      "entry": 70.58,
-      "target": 68.465,
-      "stop": 71.6375,
+      "first_seen": "2026-12-27T16:04:47.370731+00:00",
+      "last_seen": "2026-12-27T16:04:47.370731+00:00",
+      "last_bar_time": "2026-12-27 13:00:00+00:00",
+      "entry": 60.12,
+      "target": 58.90714288,
+      "stop": 60.72642856,
       "score": 6.58,
       "rr": 2.0,
       "risk_emoji": "\ud83d\udfe1",
       "status": "active",
       "lifecycle_label": "new",
-      "last_alerted_at": "2026-11-30T15:17:17.923893+00:00",
-      "alert_count": 52
+      "last_alerted_at": "2026-12-27T16:04:47.370731+00:00",
+      "alert_count": 53
     },
     "aster|TSLAUSDT|short|4h": {
       "symbol": "TSLAUSDT",
@@ -2750,19 +2752,19 @@
       "symbol": "ASTERUSDT",
       "direction": "short",
       "interval": "1h",
-      "first_seen": "2026-12-27T01:27:46.885447+00:00",
-      "last_seen": "2026-12-27T01:27:46.885447+00:00",
-      "last_bar_time": "2026-12-27 00:00:00+00:00",
-      "entry": 0.3984,
-      "target": 0.3927,
-      "stop": 0.40125,
-      "score": 6.28,
+      "first_seen": "2026-12-27T16:04:47.370731+00:00",
+      "last_seen": "2026-12-27T16:04:47.370731+00:00",
+      "last_bar_time": "2026-12-27 13:00:00+00:00",
+      "entry": 0.3977,
+      "target": 0.39086428,
+      "stop": 0.40111786,
+      "score": 5.68,
       "rr": 2.0,
-      "risk_emoji": "\ud83d\udfe1",
+      "risk_emoji": "\ud83d\udfe0",
       "status": "active",
       "lifecycle_label": "new",
-      "last_alerted_at": "2026-12-27T01:27:46.885447+00:00",
-      "alert_count": 53
+      "last_alerted_at": "2026-12-27T16:04:47.370731+00:00",
+      "alert_count": 54
     },
     "aster|ETHUSDT|long|1h": {
       "symbol": "ETHUSDT",
