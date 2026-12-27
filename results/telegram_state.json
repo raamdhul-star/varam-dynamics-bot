@@ -2,29 +2,16 @@
   "offset": 262981543,
   "sigs": [
     {
-      "symbol": "PUMP",
+      "symbol": "ZEC",
       "direction": "long",
       "interval": "1h",
-      "score": 7.68,
-      "entry": 0.003226,
-      "sl": 0.00316344,
-      "tp": 0.00335112,
-      "sl_pct": 1.939,
+      "score": 8.18,
+      "entry": 824.92,
+      "sl": 811.27428571,
+      "tp": 852.21142858,
+      "sl_pct": 1.654,
       "rr": 2.0,
-      "bar_time": "2026-12-27 15:00:00+00:00",
-      "source": "hyperliquid"
-    },
-    {
-      "symbol": "WLD",
-      "direction": "short",
-      "interval": "4h",
-      "score": 7.57,
-      "entry": 0.25229,
-      "sl": 0.26171856,
-      "tp": 0.23343288,
-      "sl_pct": 3.737,
-      "rr": 2.0,
-      "bar_time": "2026-12-27 00:00:00+00:00",
+      "bar_time": "2026-12-27 17:00:00+00:00",
       "source": "hyperliquid"
     }
   ],
@@ -111,9 +98,28 @@
     "BTC_long_1h_2026-12-24 14:00:00+00:00": "2026-12-24T17:32:25.383158+00:00",
     "ZEC_long_1h_2026-12-27 08:00:00+00:00": "2026-12-27T09:39:26.343636+00:00",
     "PUMP_long_1h_2026-12-27 15:00:00+00:00": "2026-12-27T16:42:34.996367+00:00",
-    "WLD_short_4h_2026-12-27 00:00:00+00:00": "2026-12-27T16:42:34.996367+00:00"
+    "WLD_short_4h_2026-12-27 00:00:00+00:00": "2026-12-27T16:42:34.996367+00:00",
+    "ZEC_long_1h_2026-12-27 17:00:00+00:00": "2026-12-27T21:09:10.358300+00:00"
   },
   "batches": {
+    "4596": {
+      "time": "2026-12-27T21:09:10.358300+00:00",
+      "sigs": [
+        {
+          "symbol": "ZEC",
+          "direction": "long",
+          "interval": "1h",
+          "score": 8.18,
+          "entry": 824.92,
+          "sl": 811.27428571,
+          "tp": 852.21142858,
+          "sl_pct": 1.654,
+          "rr": 2.0,
+          "bar_time": "2026-12-27 17:00:00+00:00",
+          "source": "hyperliquid"
+        }
+      ]
+    },
     "4587": {
       "time": "2026-12-27T16:42:34.996367+00:00",
       "sigs": [
@@ -425,115 +431,6 @@
           "sl_pct": 23.606,
           "rr": 2.0,
           "bar_time": "2026-12-03 00:00:00+00:00",
-          "source": "hyperliquid"
-        }
-      ]
-    },
-    "4248": {
-      "time": "2026-12-14T23:51:44.353703+00:00",
-      "sigs": [
-        {
-          "symbol": "BNB",
-          "direction": "short",
-          "interval": "1h",
-          "score": 8.3,
-          "entry": 432.06,
-          "sl": 438.01285714,
-          "tp": 420.15428572,
-          "sl_pct": 1.378,
-          "rr": 2.0,
-          "bar_time": "2026-12-14 22:00:00+00:00",
-          "source": "hyperliquid"
-        },
-        {
-          "symbol": "BTC",
-          "direction": "short",
-          "interval": "1h",
-          "score": 7.88,
-          "entry": 45310.0,
-          "sl": 45999.03571429,
-          "tp": 43931.92857142,
-          "sl_pct": 1.521,
-          "rr": 2.0,
-          "bar_time": "2026-12-14 22:00:00+00:00",
-          "source": "hyperliquid"
-        },
-        {
-          "symbol": "ETH",
-          "direction": "short",
-          "interval": "1h",
-          "score": 7.88,
-          "entry": 1375.2,
-          "sl": 1401.94285714,
-          "tp": 1321.71428572,
-          "sl_pct": 1.945,
-          "rr": 2.0,
-          "bar_time": "2026-12-14 22:00:00+00:00",
-          "source": "hyperliquid"
-        },
-        {
-          "symbol": "FARTCOIN",
-          "direction": "short",
-          "interval": "1h",
-          "score": 7.7,
-          "entry": 0.05415,
-          "sl": 0.05558464,
-          "tp": 0.05128072,
-          "sl_pct": 2.649,
-          "rr": 2.0,
-          "bar_time": "2026-12-14 22:00:00+00:00",
-          "source": "hyperliquid"
-        },
-        {
-          "symbol": "AVAX",
-          "direction": "short",
-          "interval": "1h",
-          "score": 7.7,
-          "entry": 5.5113,
-          "sl": 5.59609286,
-          "tp": 5.34171428,
-          "sl_pct": 1.539,
-          "rr": 2.0,
-          "bar_time": "2026-12-14 22:00:00+00:00",
-          "source": "hyperliquid"
-        },
-        {
-          "symbol": "DOGE",
-          "direction": "short",
-          "interval": "1h",
-          "score": 7.68,
-          "entry": 0.045409,
-          "sl": 0.04615944,
-          "tp": 0.04390812,
-          "sl_pct": 1.653,
-          "rr": 2.0,
-          "bar_time": "2026-12-14 22:00:00+00:00",
-          "source": "hyperliquid"
-        },
-        {
-          "symbol": "ZEC",
-          "direction": "short",
-          "interval": "1h",
-          "score": 7.58,
-          "entry": 633.13,
-          "sl": 657.1075,
-          "tp": 585.175,
-          "sl_pct": 3.787,
-          "rr": 2.0,
-          "bar_time": "2026-12-14 22:00:00+00:00",
-          "source": "hyperliquid"
-        },
-        {
-          "symbol": "SOL",
-          "direction": "short",
-          "interval": "1h",
-          "score": 7.58,
-          "entry": 55.2,
-          "sl": 56.22289286,
-          "tp": 53.15421428,
-          "sl_pct": 1.853,
-          "rr": 2.0,
-          "bar_time": "2026-12-14 22:00:00+00:00",
           "source": "hyperliquid"
         }
       ]
@@ -1391,18 +1288,18 @@
       "direction": "long",
       "interval": "1h",
       "first_seen": "2026-12-27T09:39:26.343636+00:00",
-      "last_seen": "2026-12-27T09:39:26.343636+00:00",
-      "last_bar_time": "2026-12-27 08:00:00+00:00",
-      "entry": 815.92,
-      "target": 836.71,
-      "stop": 805.525,
-      "score": 7.58,
+      "last_seen": "2026-12-27T21:09:10.358300+00:00",
+      "last_bar_time": "2026-12-27 17:00:00+00:00",
+      "entry": 824.92,
+      "target": 852.21142858,
+      "stop": 811.27428571,
+      "score": 8.18,
       "rr": 2.0,
-      "risk_emoji": "\ud83d\udfe1",
+      "risk_emoji": "\ud83d\udfe2",
       "status": "active",
-      "lifecycle_label": "new",
-      "last_alerted_at": "2026-12-27T09:39:26.343636+00:00",
-      "alert_count": 44
+      "lifecycle_label": "upgraded",
+      "last_alerted_at": "2026-12-27T21:09:10.358300+00:00",
+      "alert_count": 45
     },
     "TON|long|1h": {
       "symbol": "TON",
