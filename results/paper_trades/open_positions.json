@@ -110,8 +110,8 @@
     "open_time": "2026-12-05T02:09:22.205632+00:00",
     "status": "open",
     "peak_pnl_pct": 0.2573103310464264,
-    "current_price": 0.024226,
-    "current_pnl_pct": 19.317
+    "current_price": 0.0243,
+    "current_pnl_pct": 19.07
   },
   {
     "id": "MEGA_4h_cpr_target_2026-12-06",
@@ -190,28 +190,8 @@
     "open_time": "2026-12-18T02:51:18.908410+00:00",
     "status": "open",
     "peak_pnl_pct": 0.21249774082776066,
-    "current_price": 0.25167,
-    "current_pnl_pct": 13.713
-  },
-  {
-    "id": "UNI_1h_fixed_pct_2026-12-20",
-    "symbol": "UNI",
-    "interval": "1h",
-    "direction": "short",
-    "exit_style": "fixed_pct",
-    "entry_price": 4.4821,
-    "sl_price": 4.556275,
-    "tp_price": 4.33375,
-    "current_sl": 4.556275,
-    "score": 7.57,
-    "risk_label": "Low-Medium Risk",
-    "cpr_width": 0.133,
-    "cpr_type": "Narrow",
-    "open_time": "2026-12-20T18:00:52.488730+00:00",
-    "status": "open",
-    "peak_pnl_pct": 0.06253764976238807,
-    "current_price": 4.5415,
-    "current_pnl_pct": -1.325
+    "current_price": 0.25414,
+    "current_pnl_pct": 14.829
   },
   {
     "id": "ONDO_1d_cpr_target_2026-12-21",
@@ -230,8 +210,8 @@
     "open_time": "2026-12-21T00:48:23.446247+00:00",
     "status": "open",
     "peak_pnl_pct": 0.21429332764868894,
-    "current_price": 0.15197,
-    "current_pnl_pct": 19.01
+    "current_price": 0.15387,
+    "current_pnl_pct": 17.997
   },
   {
     "id": "BTC_1h_fixed_pct_2026-12-24",
@@ -250,8 +230,8 @@
     "open_time": "2026-12-24T17:32:26.089933+00:00",
     "status": "open",
     "peak_pnl_pct": 0.021387212526504648,
-    "current_price": 49239.0,
-    "current_pnl_pct": 0.389
+    "current_price": 49718.0,
+    "current_pnl_pct": 1.366
   },
   {
     "id": "BTC_1h_cpr_target_2026-12-24",
@@ -270,8 +250,8 @@
     "open_time": "2026-12-24T17:32:26.089933+00:00",
     "status": "open",
     "peak_pnl_pct": 0.021387212526504648,
-    "current_price": 49239.0,
-    "current_pnl_pct": 0.389
+    "current_price": 49718.0,
+    "current_pnl_pct": 1.366
   },
   {
     "id": "BTC_1h_trailing_2026-12-24",
@@ -290,7 +270,67 @@
     "open_time": "2026-12-24T17:32:26.089933+00:00",
     "status": "open",
     "peak_pnl_pct": 0.021387212526504648,
-    "current_price": 49239.0,
-    "current_pnl_pct": 0.389
+    "current_price": 49718.0,
+    "current_pnl_pct": 1.366
+  },
+  {
+    "id": "ZEC_1h_fixed_pct_2026-12-27",
+    "symbol": "ZEC",
+    "interval": "1h",
+    "direction": "long",
+    "exit_style": "fixed_pct",
+    "entry_price": 815.92,
+    "sl_price": 805.525,
+    "tp_price": 836.71,
+    "current_sl": 805.525,
+    "score": 7.58,
+    "risk_label": "Low-Medium Risk",
+    "cpr_width": 0.0337,
+    "cpr_type": "Narrow",
+    "open_time": "2026-12-27T09:39:26.803761+00:00",
+    "status": "open",
+    "peak_pnl_pct": 0.0,
+    "current_price": 809.76,
+    "current_pnl_pct": -0.755
+  },
+  {
+    "id": "ZEC_1h_cpr_target_2026-12-27",
+    "symbol": "ZEC",
+    "interval": "1h",
+    "direction": "long",
+    "exit_style": "cpr_target",
+    "entry_price": 815.92,
+    "sl_price": 805.525,
+    "tp_price": 836.71,
+    "current_sl": 805.525,
+    "score": 7.58,
+    "risk_label": "Low-Medium Risk",
+    "cpr_width": 0.0337,
+    "cpr_type": "Narrow",
+    "open_time": "2026-12-27T09:39:26.803761+00:00",
+    "status": "open",
+    "peak_pnl_pct": 0.0,
+    "current_price": 809.76,
+    "current_pnl_pct": -0.755
+  },
+  {
+    "id": "ZEC_1h_trailing_2026-12-27",
+    "symbol": "ZEC",
+    "interval": "1h",
+    "direction": "long",
+    "exit_style": "trailing",
+    "entry_price": 815.92,
+    "sl_price": 805.525,
+    "tp_price": 836.71,
+    "current_sl": 805.525,
+    "score": 7.58,
+    "risk_label": "Low-Medium Risk",
+    "cpr_width": 0.0337,
+    "cpr_type": "Narrow",
+    "open_time": "2026-12-27T09:39:26.803761+00:00",
+    "status": "open",
+    "peak_pnl_pct": 0.0,
+    "current_price": 809.76,
+    "current_pnl_pct": -0.755
   }
 ]
