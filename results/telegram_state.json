@@ -2,42 +2,29 @@
   "offset": 262981543,
   "sigs": [
     {
-      "symbol": "ZEC",
-      "direction": "long",
-      "interval": "1h",
-      "score": 8.57,
-      "entry": 839.23,
-      "sl": 823.58071429,
-      "tp": 870.52857142,
-      "sl_pct": 1.865,
-      "rr": 2.0,
-      "bar_time": "2026-12-29 14:00:00+00:00",
-      "source": "hyperliquid"
-    },
-    {
       "symbol": "HYPE",
       "direction": "short",
-      "interval": "1h",
-      "score": 7.88,
-      "entry": 64.769,
-      "sl": 66.04614286,
-      "tp": 62.21471428,
-      "sl_pct": 1.972,
+      "interval": "4h",
+      "score": 7.69,
+      "entry": 64.381,
+      "sl": 66.66271429,
+      "tp": 59.81757142,
+      "sl_pct": 3.544,
       "rr": 2.0,
-      "bar_time": "2026-12-29 17:00:00+00:00",
+      "bar_time": "2026-12-29 16:00:00+00:00",
       "source": "hyperliquid"
     },
     {
-      "symbol": "LIT",
-      "direction": "short",
-      "interval": "1h",
-      "score": 7.68,
-      "entry": 2.288,
-      "sl": 2.3531,
-      "tp": 2.1578,
-      "sl_pct": 2.845,
+      "symbol": "ZEC",
+      "direction": "long",
+      "interval": "4h",
+      "score": 7.69,
+      "entry": 849.59,
+      "sl": 815.06214286,
+      "tp": 918.64571428,
+      "sl_pct": 4.064,
       "rr": 2.0,
-      "bar_time": "2026-12-29 17:00:00+00:00",
+      "bar_time": "2026-12-29 12:00:00+00:00",
       "source": "hyperliquid"
     }
   ],
@@ -129,9 +116,42 @@
     "VVV_long_4h_2026-12-28 12:00:00+00:00": "2026-12-29T02:39:54.241035+00:00",
     "ZEC_long_1h_2026-12-29 14:00:00+00:00": "2026-12-29T18:21:42.459019+00:00",
     "HYPE_short_1h_2026-12-29 17:00:00+00:00": "2026-12-29T18:21:42.459019+00:00",
-    "LIT_short_1h_2026-12-29 17:00:00+00:00": "2026-12-29T18:21:42.459019+00:00"
+    "LIT_short_1h_2026-12-29 17:00:00+00:00": "2026-12-29T18:21:42.459019+00:00",
+    "HYPE_short_4h_2026-12-29 16:00:00+00:00": "2026-12-29T23:59:21.880871+00:00",
+    "ZEC_long_4h_2026-12-29 12:00:00+00:00": "2026-12-29T23:59:21.880871+00:00"
   },
   "batches": {
+    "4665": {
+      "time": "2026-12-29T23:59:21.880871+00:00",
+      "sigs": [
+        {
+          "symbol": "HYPE",
+          "direction": "short",
+          "interval": "4h",
+          "score": 7.69,
+          "entry": 64.381,
+          "sl": 66.66271429,
+          "tp": 59.81757142,
+          "sl_pct": 3.544,
+          "rr": 2.0,
+          "bar_time": "2026-12-29 16:00:00+00:00",
+          "source": "hyperliquid"
+        },
+        {
+          "symbol": "ZEC",
+          "direction": "long",
+          "interval": "4h",
+          "score": 7.69,
+          "entry": 849.59,
+          "sl": 815.06214286,
+          "tp": 918.64571428,
+          "sl_pct": 4.064,
+          "rr": 2.0,
+          "bar_time": "2026-12-29 12:00:00+00:00",
+          "source": "hyperliquid"
+        }
+      ]
+    },
     "4656": {
       "time": "2026-12-29T18:21:42.459019+00:00",
       "sigs": [
@@ -430,50 +450,6 @@
           "sl_pct": 11.451,
           "rr": 2.0,
           "bar_time": "2026-12-20 00:00:00+00:00",
-          "source": "hyperliquid"
-        }
-      ]
-    },
-    "4378": {
-      "time": "2026-12-20T18:00:51.696905+00:00",
-      "sigs": [
-        {
-          "symbol": "DOGE",
-          "direction": "short",
-          "interval": "4h",
-          "score": 8.37,
-          "entry": 0.0492,
-          "sl": 0.0509101,
-          "tp": 0.0457798,
-          "sl_pct": 3.476,
-          "rr": 2.0,
-          "bar_time": "2026-12-20 12:00:00+00:00",
-          "source": "hyperliquid"
-        },
-        {
-          "symbol": "BNB",
-          "direction": "short",
-          "interval": "1h",
-          "score": 7.89,
-          "entry": 448.01,
-          "sl": 452.63428571,
-          "tp": 438.76142858,
-          "sl_pct": 1.032,
-          "rr": 2.0,
-          "bar_time": "2026-12-20 14:00:00+00:00",
-          "source": "hyperliquid"
-        },
-        {
-          "symbol": "UNI",
-          "direction": "short",
-          "interval": "1h",
-          "score": 7.57,
-          "entry": 4.4821,
-          "sl": 4.556275,
-          "tp": 4.33375,
-          "sl_pct": 1.655,
-          "rr": 2.0,
-          "bar_time": "2026-12-20 14:00:00+00:00",
           "source": "hyperliquid"
         }
       ]
@@ -3058,19 +3034,19 @@
       "symbol": "HYPE",
       "direction": "short",
       "interval": "4h",
-      "first_seen": "2026-12-28T01:45:47.020294+00:00",
-      "last_seen": "2026-12-28T01:45:47.020294+00:00",
-      "last_bar_time": "2026-12-27 20:00:00+00:00",
-      "entry": 69.222,
-      "target": 66.14807142,
-      "stop": 70.75896429,
-      "score": 7.77,
+      "first_seen": "2026-12-29T23:59:21.880871+00:00",
+      "last_seen": "2026-12-29T23:59:21.880871+00:00",
+      "last_bar_time": "2026-12-29 16:00:00+00:00",
+      "entry": 64.381,
+      "target": 59.81757142,
+      "stop": 66.66271429,
+      "score": 7.69,
       "rr": 2.0,
       "risk_emoji": "\ud83d\udfe1",
       "status": "active",
       "lifecycle_label": "new",
-      "last_alerted_at": "2026-12-28T01:45:47.020294+00:00",
-      "alert_count": 18
+      "last_alerted_at": "2026-12-29T23:59:21.880871+00:00",
+      "alert_count": 19
     },
     "TRX|long|1h": {
       "symbol": "TRX",
@@ -4084,19 +4060,19 @@
       "symbol": "ZEC",
       "direction": "long",
       "interval": "4h",
-      "first_seen": "2026-12-01T05:16:01.142814+00:00",
-      "last_seen": "2026-12-01T05:16:01.142814+00:00",
-      "last_bar_time": "2026-11-30 20:00:00+00:00",
-      "entry": 845.14,
-      "target": 941.60714288,
-      "stop": 796.90642856,
-      "score": 7.87,
+      "first_seen": "2026-12-29T23:59:21.880871+00:00",
+      "last_seen": "2026-12-29T23:59:21.880871+00:00",
+      "last_bar_time": "2026-12-29 12:00:00+00:00",
+      "entry": 849.59,
+      "target": 918.64571428,
+      "stop": 815.06214286,
+      "score": 7.69,
       "rr": 2.0,
       "risk_emoji": "\ud83d\udfe1",
       "status": "active",
       "lifecycle_label": "new",
-      "last_alerted_at": "2026-12-01T05:16:01.142814+00:00",
-      "alert_count": 10
+      "last_alerted_at": "2026-12-29T23:59:21.880871+00:00",
+      "alert_count": 11
     },
     "MORPHO|long|1h": {
       "symbol": "MORPHO",
