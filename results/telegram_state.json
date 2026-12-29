@@ -2,16 +2,42 @@
   "offset": 262981543,
   "sigs": [
     {
-      "symbol": "VVV",
+      "symbol": "ZEC",
       "direction": "long",
-      "interval": "4h",
-      "score": 8.0,
-      "entry": 33.751,
-      "sl": 32.14471429,
-      "tp": 36.96357142,
-      "sl_pct": 4.759,
+      "interval": "1h",
+      "score": 8.57,
+      "entry": 839.23,
+      "sl": 823.58071429,
+      "tp": 870.52857142,
+      "sl_pct": 1.865,
       "rr": 2.0,
-      "bar_time": "2026-12-28 12:00:00+00:00",
+      "bar_time": "2026-12-29 14:00:00+00:00",
+      "source": "hyperliquid"
+    },
+    {
+      "symbol": "HYPE",
+      "direction": "short",
+      "interval": "1h",
+      "score": 7.88,
+      "entry": 64.769,
+      "sl": 66.04614286,
+      "tp": 62.21471428,
+      "sl_pct": 1.972,
+      "rr": 2.0,
+      "bar_time": "2026-12-29 17:00:00+00:00",
+      "source": "hyperliquid"
+    },
+    {
+      "symbol": "LIT",
+      "direction": "short",
+      "interval": "1h",
+      "score": 7.68,
+      "entry": 2.288,
+      "sl": 2.3531,
+      "tp": 2.1578,
+      "sl_pct": 2.845,
+      "rr": 2.0,
+      "bar_time": "2026-12-29 17:00:00+00:00",
       "source": "hyperliquid"
     }
   ],
@@ -20,7 +46,6 @@
   "setup": null,
   "trades": {},
   "alerted": {
-    "ZRO_short_1h_2026-11-24 11:00:00+00:00": "2026-11-24T13:00:23.399079+00:00",
     "SOL_short_4h_2026-11-24 12:00:00+00:00": "2026-11-25T05:06:24.350010+00:00",
     "AVAX_short_4h_2026-11-24 12:00:00+00:00": "2026-11-25T05:06:24.350010+00:00",
     "AVAX_short_1h_2026-11-25 13:00:00+00:00": "2026-11-25T16:13:23.426460+00:00",
@@ -101,9 +126,56 @@
     "VVV_long_1h_2026-12-28 05:00:00+00:00": "2026-12-28T08:55:45.784237+00:00",
     "DOGE_short_1h_2026-12-28 07:00:00+00:00": "2026-12-28T08:55:45.784237+00:00",
     "VVV_long_1h_2026-12-28 15:00:00+00:00": "2026-12-28T19:31:10.234230+00:00",
-    "VVV_long_4h_2026-12-28 12:00:00+00:00": "2026-12-29T02:39:54.241035+00:00"
+    "VVV_long_4h_2026-12-28 12:00:00+00:00": "2026-12-29T02:39:54.241035+00:00",
+    "ZEC_long_1h_2026-12-29 14:00:00+00:00": "2026-12-29T18:21:42.459019+00:00",
+    "HYPE_short_1h_2026-12-29 17:00:00+00:00": "2026-12-29T18:21:42.459019+00:00",
+    "LIT_short_1h_2026-12-29 17:00:00+00:00": "2026-12-29T18:21:42.459019+00:00"
   },
   "batches": {
+    "4656": {
+      "time": "2026-12-29T18:21:42.459019+00:00",
+      "sigs": [
+        {
+          "symbol": "ZEC",
+          "direction": "long",
+          "interval": "1h",
+          "score": 8.57,
+          "entry": 839.23,
+          "sl": 823.58071429,
+          "tp": 870.52857142,
+          "sl_pct": 1.865,
+          "rr": 2.0,
+          "bar_time": "2026-12-29 14:00:00+00:00",
+          "source": "hyperliquid"
+        },
+        {
+          "symbol": "HYPE",
+          "direction": "short",
+          "interval": "1h",
+          "score": 7.88,
+          "entry": 64.769,
+          "sl": 66.04614286,
+          "tp": 62.21471428,
+          "sl_pct": 1.972,
+          "rr": 2.0,
+          "bar_time": "2026-12-29 17:00:00+00:00",
+          "source": "hyperliquid"
+        },
+        {
+          "symbol": "LIT",
+          "direction": "short",
+          "interval": "1h",
+          "score": 7.68,
+          "entry": 2.288,
+          "sl": 2.3531,
+          "tp": 2.1578,
+          "sl_pct": 2.845,
+          "rr": 2.0,
+          "bar_time": "2026-12-29 17:00:00+00:00",
+          "source": "hyperliquid"
+        }
+      ]
+    },
     "4637": {
       "time": "2026-12-29T02:39:54.241035+00:00",
       "sigs": [
@@ -402,37 +474,6 @@
           "sl_pct": 1.655,
           "rr": 2.0,
           "bar_time": "2026-12-20 14:00:00+00:00",
-          "source": "hyperliquid"
-        }
-      ]
-    },
-    "4333": {
-      "time": "2026-12-19T03:14:32.900208+00:00",
-      "sigs": [
-        {
-          "symbol": "TAO",
-          "direction": "long",
-          "interval": "1h",
-          "score": 8.07,
-          "entry": 168.58,
-          "sl": 164.46357144,
-          "tp": 176.81285712,
-          "sl_pct": 2.442,
-          "rr": 2.0,
-          "bar_time": "2026-12-19 00:00:00+00:00",
-          "source": "hyperliquid"
-        },
-        {
-          "symbol": "ETH",
-          "direction": "long",
-          "interval": "1h",
-          "score": 7.88,
-          "entry": 1542.9,
-          "sl": 1505.12142856,
-          "tp": 1618.45714288,
-          "sl_pct": 2.449,
-          "rr": 2.0,
-          "bar_time": "2026-12-19 00:00:00+00:00",
           "source": "hyperliquid"
         }
       ]
@@ -1145,19 +1186,19 @@
       "symbol": "HYPE",
       "direction": "short",
       "interval": "1h",
-      "first_seen": "2026-12-17T23:12:31.300124+00:00",
-      "last_seen": "2026-12-18T02:51:18.212450+00:00",
-      "last_bar_time": "2026-12-17 23:00:00+00:00",
-      "entry": 62.547,
-      "target": 59.63271428,
-      "stop": 64.00414286,
-      "score": 7.58,
+      "first_seen": "2026-12-29T18:21:42.459019+00:00",
+      "last_seen": "2026-12-29T18:21:42.459019+00:00",
+      "last_bar_time": "2026-12-29 17:00:00+00:00",
+      "entry": 64.769,
+      "target": 62.21471428,
+      "stop": 66.04614286,
+      "score": 7.88,
       "rr": 2.0,
       "risk_emoji": "\ud83d\udfe1",
       "status": "active",
-      "lifecycle_label": "continuing",
-      "last_alerted_at": "2026-12-18T02:51:18.212450+00:00",
-      "alert_count": 37
+      "lifecycle_label": "new",
+      "last_alerted_at": "2026-12-29T18:21:42.459019+00:00",
+      "alert_count": 38
     },
     "NEAR|short|1h": {
       "symbol": "NEAR",
@@ -1289,19 +1330,19 @@
       "symbol": "ZEC",
       "direction": "long",
       "interval": "1h",
-      "first_seen": "2026-12-27T09:39:26.343636+00:00",
-      "last_seen": "2026-12-27T21:09:10.358300+00:00",
-      "last_bar_time": "2026-12-27 17:00:00+00:00",
-      "entry": 824.92,
-      "target": 852.21142858,
-      "stop": 811.27428571,
-      "score": 8.18,
+      "first_seen": "2026-12-29T18:21:42.459019+00:00",
+      "last_seen": "2026-12-29T18:21:42.459019+00:00",
+      "last_bar_time": "2026-12-29 14:00:00+00:00",
+      "entry": 839.23,
+      "target": 870.52857142,
+      "stop": 823.58071429,
+      "score": 8.57,
       "rr": 2.0,
       "risk_emoji": "\ud83d\udfe2",
       "status": "active",
-      "lifecycle_label": "upgraded",
-      "last_alerted_at": "2026-12-27T21:09:10.358300+00:00",
-      "alert_count": 45
+      "lifecycle_label": "new",
+      "last_alerted_at": "2026-12-29T18:21:42.459019+00:00",
+      "alert_count": 46
     },
     "TON|long|1h": {
       "symbol": "TON",
@@ -2189,19 +2230,19 @@
       "symbol": "LIT",
       "direction": "short",
       "interval": "1h",
-      "first_seen": "2026-12-04T19:31:07.004586+00:00",
-      "last_seen": "2026-12-04T19:31:07.004586+00:00",
-      "last_bar_time": "2026-12-04 18:00:00+00:00",
-      "entry": 2.2535,
-      "target": 2.0549,
-      "stop": 2.3528,
+      "first_seen": "2026-12-29T18:21:42.459019+00:00",
+      "last_seen": "2026-12-29T18:21:42.459019+00:00",
+      "last_bar_time": "2026-12-29 17:00:00+00:00",
+      "entry": 2.288,
+      "target": 2.1578,
+      "stop": 2.3531,
       "score": 7.68,
       "rr": 2.0,
       "risk_emoji": "\ud83d\udfe1",
       "status": "active",
       "lifecycle_label": "new",
-      "last_alerted_at": "2026-12-04T19:31:07.004586+00:00",
-      "alert_count": 23
+      "last_alerted_at": "2026-12-29T18:21:42.459019+00:00",
+      "alert_count": 24
     },
     "ETHFI|long|1d": {
       "symbol": "ETHFI",
