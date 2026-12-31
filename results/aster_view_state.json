@@ -2098,7 +2098,9 @@
     "aster|BTCUSDT|long|1h|2026-12-30 21:00:00+00:00": "2026-12-30T22:01:15.093685+00:00",
     "aster|OPENAIUSDT|long|1h|2026-12-30 20:00:00+00:00": "2026-12-30T22:01:15.093685+00:00",
     "aster|NVDAUSDT|short|4h|2026-12-30 12:00:00+00:00": "2026-12-30T22:01:15.093685+00:00",
-    "aster|SPCXUSDT|short|4h|2026-12-30 12:00:00+00:00": "2026-12-30T22:01:15.093685+00:00"
+    "aster|SPCXUSDT|short|4h|2026-12-30 12:00:00+00:00": "2026-12-30T22:01:15.093685+00:00",
+    "aster|BTCUSDT|long|4h|2026-12-30 20:00:00+00:00": "2026-12-31T02:35:43.169578+00:00",
+    "aster|TSLAUSDT|long|4h|2026-12-30 20:00:00+00:00": "2026-12-31T02:35:43.169578+00:00"
   },
   "calls": {
     "aster|ETHUSDT|long|4h": {
@@ -2141,19 +2143,19 @@
       "symbol": "BTCUSDT",
       "direction": "long",
       "interval": "4h",
-      "first_seen": "2026-12-18T17:40:34.624082+00:00",
-      "last_seen": "2026-12-18T17:40:34.624082+00:00",
-      "last_bar_time": "2026-12-18 12:00:00+00:00",
-      "entry": 45351.5,
-      "target": 48808.05714288,
-      "stop": 43623.22142856,
-      "score": 7.49,
+      "first_seen": "2026-12-31T02:35:43.169578+00:00",
+      "last_seen": "2026-12-31T02:35:43.169578+00:00",
+      "last_bar_time": "2026-12-30 20:00:00+00:00",
+      "entry": 49977.4,
+      "target": 52286.90714288,
+      "stop": 48822.64642856,
+      "score": 7.19,
       "rr": 2.0,
       "risk_emoji": "\ud83d\udfe1",
       "status": "active",
       "lifecycle_label": "new",
-      "last_alerted_at": "2026-12-18T17:40:34.624082+00:00",
-      "alert_count": 21
+      "last_alerted_at": "2026-12-31T02:35:43.169578+00:00",
+      "alert_count": 22
     },
     "aster|SPXUSDT|short|1h": {
       "symbol": "SPXUSDT",
@@ -3149,19 +3151,19 @@
       "symbol": "TSLAUSDT",
       "direction": "long",
       "interval": "4h",
-      "first_seen": "2026-12-29T18:46:51.943128+00:00",
-      "last_seen": "2026-12-29T18:46:51.943128+00:00",
-      "last_bar_time": "2026-12-29 12:00:00+00:00",
-      "entry": 386.65,
-      "target": 395.18285712,
-      "stop": 382.38357144,
-      "score": 6.09,
+      "first_seen": "2026-12-31T02:35:43.169578+00:00",
+      "last_seen": "2026-12-31T02:35:43.169578+00:00",
+      "last_bar_time": "2026-12-30 20:00:00+00:00",
+      "entry": 387.52,
+      "target": 395.83214288,
+      "stop": 383.36392856,
+      "score": 6.59,
       "rr": 2.0,
       "risk_emoji": "\ud83d\udfe1",
       "status": "active",
       "lifecycle_label": "new",
-      "last_alerted_at": "2026-12-29T18:46:51.943128+00:00",
-      "alert_count": 31
+      "last_alerted_at": "2026-12-31T02:35:43.169578+00:00",
+      "alert_count": 32
     },
     "aster|QQQUSDT|long|4h": {
       "symbol": "QQQUSDT",
